@@ -1,5 +1,8 @@
 Here will all the coding principles exist.
 
+== Folder structure ==
+Mention that namespaces should fit location.
+
 == Brackets ==
 
 Always start curly brackets on the line below a statement
@@ -19,3 +22,8 @@ Always use brackets even though there is only one execution
  }
 
 == Variable naming convention ==
+
+Enums (Use '''enum class'''
+ enum class Weekday { MONDAY, TUESDAY, WEDNESDAY, ..., SUNDAY };
+
+
