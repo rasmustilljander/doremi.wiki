@@ -23,7 +23,7 @@ Always use brackets even though there is only one execution
 
 == Variable naming convention ==
 
-Prefer long name instead of short name, we are all using IDEs anyway.
+Prefer long name instead of short name, we are all using IDEs anyway. Prefer easier to read code over file size.
  mDescription > mDesc
  public void CalculateVectorX() > public void CalcVelX()
 
@@ -35,6 +35,5 @@ Class member variables
 
 Parameterlist variable
  public void <methodName>(const float p_variableName)
-
 
 
