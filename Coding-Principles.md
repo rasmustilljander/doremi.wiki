@@ -8,6 +8,7 @@ Here will all the coding principles exist.
 Always start curly brackets on the line below a statement
 
 `public void <functionName>() 
+
 {
 // Code here
 }
