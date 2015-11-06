@@ -7,11 +7,10 @@ Here will all the coding principles exist.
 
 Always start curly brackets on the line below a statement
 
-<nowiki>
-public <methodName>() 
-
-{
-
-    // Code here
-}
-</nowiki>
+ <nowiki>
+ public <methodName>() 
+ {
+ 
+     // Code here
+ }
+ </nowiki>
