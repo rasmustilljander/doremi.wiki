@@ -23,7 +23,9 @@ Always use brackets even though there is only one execution
 
 == Variable naming convention ==
 
-Enums (Use '''enum class'''
+Enums class
  enum class Weekday { MONDAY, TUESDAY, WEDNESDAY, ..., SUNDAY };
 
+Class member variables
+ float mVelocityVectorX;
 
