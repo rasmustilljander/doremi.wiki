@@ -9,7 +9,9 @@ Always start curly brackets on the line below a statement
 
 <nowiki>
 public <methodName>() 
+
 {
+
     // Code here
 }
 </nowiki>
