@@ -2,9 +2,6 @@ Here will all the coding principles exist.
 
 == Brackets ==
 
-
-=== Curly brackets === 
-
 Always start curly brackets on the line below a statement
  public <methodName>() 
  { 
@@ -12,7 +9,7 @@ Always start curly brackets on the line below a statement
  }
 
 Always use brackets even though there is only one execution
- if()
+ if(<condition>)
  {
      myFunction();
  }
@@ -20,3 +17,5 @@ Always use brackets even though there is only one execution
  {
      myOtherFunction();
  }
+
+== Variable naming convention ==
