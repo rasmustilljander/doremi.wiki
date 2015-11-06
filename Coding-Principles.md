@@ -10,7 +10,9 @@ Always start curly brackets on the line below a statement
 `public void <functionName>() 
 
 {
+
 // Code here
+
 }
 `
 
