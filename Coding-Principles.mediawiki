@@ -23,9 +23,18 @@ Always use brackets even though there is only one execution
 
 == Variable naming convention ==
 
+Prefer long name instead of short name, we are all using IDEs anyway.
+ mDescription > mDesc
+ public void CalculateVectorX() > public void CalcVelX()
+
 Enums class
  enum class Weekday { MONDAY, TUESDAY, WEDNESDAY, ..., SUNDAY };
 
 Class member variables
- float mVelocityVectorX;
+ float m_velocityVectorX;
+
+Parameterlist variable
+ public void <methodName>(const float p_variableName)
+
+
 
