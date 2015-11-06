@@ -10,3 +10,13 @@ Always start curly brackets on the line below a statement
  { 
      // Code here
  }
+
+Always use brackets even though there is only one execution
+ if()
+ {
+     myFunction();
+ }
+ else
+ {
+     myOtherFunction();
+ }
