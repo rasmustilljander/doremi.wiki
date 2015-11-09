@@ -21,7 +21,6 @@ Class member variables
 
 
 == Struct ==
-
  struct MyStruct
  {
     MyStruct(const float& p_value) : value(p_value)
