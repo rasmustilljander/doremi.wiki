@@ -24,22 +24,21 @@ Class member variables
 
  struct MyStruct
  {
- MyStruct(const float& p_value) : value(p_value)
- {
+    MyStruct(const float& p_value) : value(p_value)
+    {
  
- }
-
- MyStruct() : value(0)
- {
- 
- }
-
- ~MyStruct()
- {
- 
- }
+    }
+    MyStruct() : value(0)
+    {
+       //
+    }
+    ~MyStruct()
+    {
+       //
+    }
     float value;
  }
+
 == Enum ==
 
 Enums class
