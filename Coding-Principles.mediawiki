@@ -47,7 +47,10 @@ Prefer long name instead of short name, we are all using IDEs anyway. Prefer eas
  public void CalculateVectorX() > public void CalcVelX()
 
 
+== General ==
 
+=== Strings ===
+*Generally prefer std::string over char*
 
 
 
