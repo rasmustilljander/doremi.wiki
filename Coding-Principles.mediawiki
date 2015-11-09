@@ -46,7 +46,7 @@ Enums class
  };
 
 * Enum if used with bitmasks
- enum class SUBSYSTEM 
+ enum class SubSystem
  { 
     GRAPICHS = 1, 
     SOUND = 2, 
