@@ -36,6 +36,12 @@ Class member variables
 Enums class
  enum class Weekday { MONDAY, TUESDAY, WEDNESDAY, ..., SUNDAY };
 
+ enum class SUBSYSTEM 
+ { 
+    GRAPICHS = 1, 
+    SOUND = 2, 
+    MEMORYMANAGEMENT = 4
+ };
 
 == Conditional statements ==
 
