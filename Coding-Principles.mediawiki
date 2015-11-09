@@ -3,8 +3,7 @@ Here will all the coding principles exist.
 == Folder structure ==
  <repositoryRoot>
  Sound
-
-<repositoryRoot>/<system>/Include
+ <repositoryRoot>/<system>/Include
 
 == Method ==
 
