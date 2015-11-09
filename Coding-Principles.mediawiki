@@ -50,8 +50,8 @@ Enums class
  { 
     GRAPICHS = 1, 
     SOUND = 2, 
-    MEMORYMANAGEMENT = 4,
-    ALL = GRAPICHS | SOUND | MEMORYMANAGEMENT
+    MEMORY_MANAGEMENT = 4,
+    ALL = GRAPICHS | SOUND | MEMORY_MANAGEMENT
  };
 
 == Conditional statements ==
