@@ -21,20 +21,13 @@ Class member variables
 
 
 == Struct ==
+* Avoid pointers in structs
+
  struct MyStruct
  {
-    MyStruct(const float& p_value) : value(p_value)
-    {
-       //
-    }
-    MyStruct() : value(0)
-    {
-       //
-    }
-    ~MyStruct()
-    {
-       //
-    }
+    MyStruct() : value(0) {} // Default constructor
+    MyStruct(const float& p_value) : value(p_value) {}
+    ~MyStruct() {}
     float value;
  }
 
