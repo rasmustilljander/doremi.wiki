@@ -1,7 +1,10 @@
 Here will all the coding principles exist.
 
 == Folder structure ==
-Mention that namespaces should fit location.
+ <repositoryRoot>
+ Sound
+
+<repositoryRoot>/<system>/Include
 
 == Method ==
 
@@ -68,15 +71,16 @@ Always use brackets even though there is only one execution
 
 == Variable naming convention ==
 
-Prefer long name instead of short name, we are all using IDEs anyway. Prefer easier to read code over file size.
+*Prefer long name instead of short name, we are all using IDEs anyway. 
  mDescription > mDesc
+
+*Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVelX()
 
-
 == General ==
+*
+
 
 === Strings ===
-*Generally prefer std::string over char*
-
-
+*Always prefer std::string
 
