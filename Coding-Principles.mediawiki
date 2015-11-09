@@ -5,10 +5,10 @@ Mention that namespaces should fit location.
 
 == Method ==
 
-Parameterlist variable
+*Parameterlist variable
  public void <methodName>(const float p_variableName)
 
-Always start curly brackets on the line below a statement
+*Always start curly brackets on the line below a statement
  public <methodName>() 
  { 
      // Code here
@@ -22,6 +22,24 @@ Class member variables
 
 == Struct ==
 
+ struct MyStruct
+ {
+ MyStruct(const float& p_value) : value(p_value)
+ {
+ 
+ }
+
+ MyStruct() : value(0)
+ {
+ 
+ }
+
+ ~MyStruct()
+ {
+ 
+ }
+    float value;
+ }
 == Enum ==
 
 Enums class
