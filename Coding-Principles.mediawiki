@@ -1,6 +1,8 @@
 Here will all the coding principles exist.
 
 == Folder structure ==
+
+=== Source code repository ===
  <repositoryRoot>
     readme.txt
     Engine
@@ -16,6 +18,9 @@ Here will all the coding principles exist.
        Include
        Source
 
+=== repository ===
+
+
 == Method ==
 
 *Parameterlist variable
@@ -29,7 +34,7 @@ Here will all the coding principles exist.
 
 == Class ==
 
-Class member variables
+* Class member variables
  float m_velocityVectorX;
 
 
@@ -81,10 +86,10 @@ Always use brackets even though there is only one execution
 
 == Variable naming convention ==
 
-*Prefer long name instead of short name, we are all using IDEs anyway. 
+* Prefer long name instead of short name, we are all using IDEs anyway. 
  mDescription > mDesc
 
-*Prefer easier to read code over file size.
+* Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVelX()
 
 == General ==
