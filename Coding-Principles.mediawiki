@@ -34,13 +34,24 @@ Class member variables
 == Enum ==
 
 Enums class
- enum class Weekday { MONDAY, TUESDAY, WEDNESDAY, ..., SUNDAY };
 
+* Enum if used with bitmasks
+ enum class Weekday 
+ { 
+    MONDAY, 
+    TUESDAY, 
+    WEDNESDAY, 
+    ..., 
+    SUNDAY 
+ };
+
+* Enum if used with bitmasks
  enum class SUBSYSTEM 
  { 
     GRAPICHS = 1, 
     SOUND = 2, 
-    MEMORYMANAGEMENT = 4
+    MEMORYMANAGEMENT = 4,
+    ALL = GRAPICHS | SOUND | MEMORYMANAGEMENT
  };
 
 == Conditional statements ==
