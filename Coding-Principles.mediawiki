@@ -2,8 +2,19 @@ Here will all the coding principles exist.
 
 == Folder structure ==
  <repositoryRoot>
- Sound
- <repositoryRoot>/<system>/Include
+    readme.txt
+    Engine
+       Include
+       Source
+       Audio
+          Include
+          Source
+       Graphics
+          Include
+          Source
+    Game
+       Include
+       Source
 
 == Method ==
 
