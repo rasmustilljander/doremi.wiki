@@ -18,8 +18,9 @@ Here will all the coding principles exist.
        Include
        Source
 
-=== repository ===
-
+=== Resource repository ===
+ <repositoryRoot>
+ 
 
 == Method ==
 
@@ -49,11 +50,11 @@ Here will all the coding principles exist.
     float value;
  }
 
+
 == Enum ==
+* Prefer enum class over enum
 
-Enums class
-
-* Enum if used in general
+* Enum when in general
  enum class Weekday 
  { 
     MONDAY, 
@@ -72,9 +73,9 @@ Enums class
     ALL = GRAPICHS | SOUND | MEMORY_MANAGEMENT
  };
 
-== Conditional statements ==
 
-Always use brackets even though there is only one execution
+== Conditional statements ==
+* Always use brackets even though there is only one execution
  if(<condition>)
  {
      myFunction();
@@ -84,6 +85,7 @@ Always use brackets even though there is only one execution
      myOtherFunction();
  }
 
+
 == Variable naming convention ==
 
 * Prefer long name instead of short name, we are all using IDEs anyway. 
@@ -92,10 +94,10 @@ Always use brackets even though there is only one execution
 * Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVelX()
 
+
 == General ==
-*
+* 
 
 
 === Strings ===
 * Always prefer std::string
-
