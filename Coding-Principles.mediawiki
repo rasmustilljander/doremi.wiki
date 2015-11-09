@@ -53,7 +53,7 @@ Here will all the coding principles exist.
 
 Enums class
 
-* Enum if used with bitmasks
+* Enum if used in general
  enum class Weekday 
  { 
     MONDAY, 
@@ -63,7 +63,7 @@ Enums class
     SUNDAY 
  };
 
-* Enum if used with bitmasks
+* Enum if used with bitmask logic
  enum class SubSystem
  { 
     GRAPICHS = 1, 
@@ -97,5 +97,5 @@ Always use brackets even though there is only one execution
 
 
 === Strings ===
-*Always prefer std::string
+* Always prefer std::string
 
