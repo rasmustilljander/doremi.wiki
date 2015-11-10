@@ -62,8 +62,8 @@ Here will all the coding principles exist.
  {
     // Use initialize list in constructors
  }
-
  virtual ~MyClass();
+ 
  void OverrideThisMethod() override;
  virtual void OverrideYetMethodAndLetSubClassOverride() override;
  
