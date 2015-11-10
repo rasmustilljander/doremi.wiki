@@ -18,16 +18,28 @@ Here will all the coding principles exist.
        Include
        Source
 
+
 === Resource repository ===
  <repositoryRoot>
- 
+
 
 == Method ==
 
-*Parameterlist variable
+* Define constants factor at the beginning
+ float chanceOfCrime()
+ {
+    const float criminalFactor = 0.10f;
+    const std::string reason = God::getInstance().get();
+    return reason * criminalFactor;
+ }
+
+* Parameterlist variable should be prefixed with "p_"
  public void <methodName>(const float& p_variableName)
 
-*Always start curly brackets on the line below a statement
+* Out variables should be prefixed with "o_"
+ public void <methodName>(float& o_variableName)
+
+* Always start curly brackets on the line below a statement
  public <methodName>() 
  { 
      // Code here
@@ -94,6 +106,7 @@ Here will all the coding principles exist.
     // TODO
  }
 
+
 == Variable naming convention ==
 
 * Prefer long name instead of short name, we are all using IDEs anyway. 
@@ -104,8 +117,8 @@ Here will all the coding principles exist.
 
 
 == General ==
-* 
+* 4 space insteads of tabs
 
 
 === Strings ===
-* Always prefer std::string
+* Always prefer std::string over char* or std::wstring etc etc
