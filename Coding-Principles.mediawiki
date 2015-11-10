@@ -50,6 +50,23 @@ Here will all the coding principles exist.
 * Class member variables
  float m_velocityVectorX;
 
+* Something here text hej
+ class MyClass
+ {
+ 
+ public: 
+ MyClass() : value1(0.0f), value2(1.0f)
+ {
+ 
+ }
+ 
+ virtual ~MyClass();
+ 
+ private:
+ float value1;
+ float value2;
+ };
+
 
 == Struct ==
 * Avoid pointers in structs
@@ -85,6 +102,10 @@ Here will all the coding principles exist.
     MEMORY_MANAGEMENT = 4,
     ALL = GRAPICHS | SOUND | MEMORY_MANAGEMENT
  };
+
+
+== For loop ==
+
 
 
 == Conditional statements ==
