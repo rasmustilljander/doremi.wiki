@@ -25,7 +25,7 @@ Here will all the coding principles exist.
 == Method ==
 
 *Parameterlist variable
- public void <methodName>(const float p_variableName)
+ public void <methodName>(const float& p_variableName)
 
 *Always start curly brackets on the line below a statement
  public <methodName>() 
