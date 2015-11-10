@@ -89,7 +89,7 @@ Here will all the coding principles exist.
 == Variable naming convention ==
 
 * Prefer long name instead of short name, we are all using IDEs anyway. 
- mDescription > mDesc
+ m_description > m_desc
 
 * Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVelX()
