@@ -101,11 +101,7 @@ Here will all the coding principles exist.
 * Always have else clause to conditions
  if(<condition>)
  {}
- else
- {
-    // TODO
- }
-
+ else{ /* This else should never happend, I have not forgotten it. */ }
 
 == Variable naming convention ==
 
