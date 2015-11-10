@@ -45,9 +45,10 @@ Here will all the coding principles exist.
  struct MyStruct
  {
     MyStruct() : value(0) {} // Default constructor
-    MyStruct(const float& p_value) : value(p_value) {}
-    ~MyStruct() {}
-    float value;
+    MyStruct(const float& p_value1, const float& p_value2 ) : value1(p_value1), value1(p_value2) {}
+    ~MyStruct() {} // Non-virtual destructors
+    float value1;
+    float value2;
  }
 
 
