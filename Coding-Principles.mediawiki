@@ -51,16 +51,22 @@ Here will all the coding principles exist.
  float m_velocityVectorX;
 
 * Something here text hej
- class MyClass
+* Always use virtual destructor
+* Always use override keyword when overriding
+
+ class MyClass : public AnotherClass
  {
  
  public: 
  MyClass() : value1(0.0f), value2(1.0f)
  {
- 
+    // Use initialize list in constructors
  }
  
  virtual ~MyClass();
+
+ void OverrideThisMethod() override;
+ virtual void OverrideYetMethodAndLetSubClassOverride() override;
  
  private:
  float value1;
@@ -70,6 +76,8 @@ Here will all the coding principles exist.
 
 == Struct ==
 * Avoid pointers in structs
+* Skip Inititalize, prefer constructor with arguments
+* Skip virtual destructor
 
  struct MyStruct
  {
