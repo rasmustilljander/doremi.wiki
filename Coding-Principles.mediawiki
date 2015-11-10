@@ -86,6 +86,13 @@ Here will all the coding principles exist.
      myOtherFunction();
  }
 
+* Always have else clause to conditions
+ if(<condition>)
+ {}
+ else
+ {
+    // TODO
+ }
 
 == Variable naming convention ==
 
