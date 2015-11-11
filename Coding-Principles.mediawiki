@@ -37,6 +37,7 @@ Here will all the coding principles exist.
  {
  // Code here
  }
+
 * Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace.
  namespace <EngineName> 
  {
@@ -44,6 +45,12 @@ Here will all the coding principles exist.
  {
  // Code here
  }
+ }
+
+* Lastly, the game should have its own namespace
+ namespace <GameName>
+ {
+ // Code here
  }
 
 === Resource repository ===
