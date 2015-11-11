@@ -139,7 +139,7 @@ Here will all the coding principles exist.
  m_description > m_desc
 
 * Prefer easier to read code over file size.
- public void CalculateVectorX() > public void CalcVelX()
+ public void CalculateVectorX() > public void CalcVecX()
 
 
 == General ==
