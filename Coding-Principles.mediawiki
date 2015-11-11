@@ -143,7 +143,7 @@ Here will all the coding principles exist.
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
 * Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
-http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
+* LINK HERE
 
 
 == Integer types ==
@@ -151,7 +151,7 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 * Define if signed / unsigned
 
 * Use the integers as specified in <cstdint>
-http://www.cplusplus.com/reference/cstdint/
+* Link HERE
  
 == Variable naming convention ==
 
