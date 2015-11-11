@@ -28,6 +28,24 @@ Here will all the coding principles exist.
        Include
        Source
 
+=== Namespaces ===
+* Never specify '''using namespace xxx;''' within a header file.
+* Specification for using specific namespaces should be done within each scope (function).
+* In extreme cases namespaces can be specified per .cpp file.
+* If a file is located within the Engine it should define its code to exist within the following namespace
+ namespace <EngineName> 
+ {
+ // Code here
+ }
+* Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace.
+ namespace <EngineName> 
+ {
+ namespace <EngineSubsystemName> 
+ {
+ // Code here
+ }
+ }
+
 === Resource repository ===
  <repositoryRoot>
 
@@ -182,11 +200,6 @@ http://www.cplusplus.com/reference/cstdint/
  void <functionName>(const std::vector<float>& myVector) {
     const size_t
  }
-
-
-== Namespaces ==
-* Text here
-
 
 == Tabs ==
 * 4 space insteads of tabs
