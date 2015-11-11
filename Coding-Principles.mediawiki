@@ -85,8 +85,8 @@ Here will all the coding principles exist.
     MyClass() : value1(0.0f), value2(1.0f) // Default constructor
     {
        // Use initialize list in constructors
-       // The definitions of the default constructor should reside within the .cpp file
-       //   ,however, I could not do that easily here.
+       // The definitions of the default constructor should reside within the
+       //   .cpp file, however, I could not do that easily here.
     }
     virtual ~MyClass();
  
