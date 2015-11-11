@@ -196,7 +196,7 @@ http://www.cplusplus.com/reference/cstdint/
     }
  }
  
- // This code will actually be faster as it does not create any branches within this method. It, however, requires the developer to design it correctly from the beginning by putting '''throw''' inside the method thats being called.  
+ // This code will actually be faster as it does not create any branches within this method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.  
  http://stackoverflow.com/questions/16784601/does-try-catch-block-decrease-performance
  void <methodName>() 
  {
