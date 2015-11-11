@@ -138,16 +138,24 @@ Here will all the coding principles exist.
  }
  else{ /* This else should never happend, I have not forgotten it. */ }
 
+
+=== Preprocessing ===
+* As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
+
+* Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
+ #SAFE_DELETE()
+ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
+
+
 == General ==
 
-=== Integer values ===
-* Specify the correct signed / unsigned value for integer values
+=== Integer types ===
+* Prefer size_t over unsigned int
+* Define if signed / unsigned
+
+* Use the integers as specified in <cstdint>
 http://www.cplusplus.com/reference/cstdint/
  
-
-* size_t
- Prefer size_t over unsigned intconst size_t
-
 === Variable naming convention ===
 
 * Prefer long name instead of short name, we are all using IDEs anyway. 
