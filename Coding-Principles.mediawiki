@@ -151,8 +151,9 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 * Use the following rules when choosing integer
  size_t over unsigned int
  otherwise signed int
-* If some special integer type is required, use the ones specified in <cstdint>
-http://www.cplusplus.com/reference/cstdint/
+* If some special integer type is required, use the ones specified in 
+ <cstdint>
+ http://www.cplusplus.com/reference/cstdint/
 
 
 == Variable naming convention ==
