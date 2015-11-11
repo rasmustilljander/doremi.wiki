@@ -11,20 +11,33 @@ Here will all the coding principles exist.
 
 === Source code repository ===
  <repositoryRoot>
-    readme.txt
+    CMakeLists.txt
     Engine
+       CMakeLists.txt
        Include
        Source
-       Audio
-          Include
-          Source
        Graphics
+          CMakeLists.txt
           Include
           Source
        Memory
+          CMakeLists.txt
+          Include
+          Source
+       Network
+          CMakeLists.txt
+          Include
+          Source
+       Physics
+          CMakeLists.txt
+          Include
+          Source
+       Sound
+          CMakeLists.txt
           Include
           Source
     Game
+       CMakeLists.txt
        Include
        Source
 
@@ -55,6 +68,30 @@ Here will all the coding principles exist.
 
 === Resource repository ===
  <repositoryRoot>
+    Mesh
+       <internalOrder>
+    Texture
+       <internalOrder>
+    Sound
+       <internalOrder>
+    CMake
+       Modules
+    External
+       Include
+       dll
+          x86
+             debug
+             release
+          x64
+             debug
+             release
+       lib
+          x86
+             debug
+             release
+          x64
+             debug
+             release
 
 == General stuff ==
 === Variable naming convention ===
