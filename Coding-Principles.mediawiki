@@ -138,7 +138,17 @@ Here will all the coding principles exist.
  }
  else{ /* This else should never happend, I have not forgotten it. */ }
 
-== Variable naming convention ==
+== General ==
+
+=== Integer values ===
+* Specify the correct signed / unsigned value for integer values
+http://www.cplusplus.com/reference/cstdint/
+ 
+
+* size_t
+ Prefer size_t over unsigned intconst size_t
+
+=== Variable naming convention ===
 
 * Prefer long name instead of short name, we are all using IDEs anyway. 
  m_description > m_desc
@@ -146,20 +156,24 @@ Here will all the coding principles exist.
 * Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVecX()
 
-
-== General ==
-
 === For loop ===
 * Text here
  void <functionName>(const std::vector<float>& myVector) {
-    const size_t
+    const size_t 
  }
 
-== Namespaces ==
+
+=== Namespaces ===
 * Text here
+
 
 === Tabs ===
 * 4 space insteads of tabs
 
+
 === Strings ===
 * Always prefer std::string over char* or std::wstring etc etc
+
+
+=== Lambda expressions ===
+* Should we use or not?
