@@ -49,46 +49,38 @@ Here will all the coding principles exist.
 === Resource repository ===
  <repositoryRoot>
 
+== General stuff ==
+=== Variable naming convention ===
+* Prefer long name instead of short name, we are all using IDEs anyway. 
+ m_description > m_desc
 
-== Variables ==
+* Prefer easier to read code over file size.
+ public void CalculateVectorX() > public void CalcVecX()
+
+
+=== Preprocessing ===
+* As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
+
+* Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
+http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
+
+
+=== Variables in general ===
 * Always define variables as const if possible.
 * Avoid pointers as much as it is practical.
 
 
-== Method ==
+=== Integer types ===
+* Prefer size_t over unsigned int
+* Use the following rules when choosing integer
+ size_t over unsigned int
+ otherwise signed int
+* If some special integer type is required, use the ones specified in the following include
+ #include <cstdint>
+http://www.cplusplus.com/reference/cstdint/
 
-* Begin methods with a uppercase letters
-* Always fetch return data before return statement
- float GetData()
- {
-    const float returnData = GetSomeData();
-    return returnData;
- }
-
-* Get coefficients/factors in the beginning of methods
-* If multiplication with use of factors is done on return statement, use parenthesis.
- float GetChanceOfCrime()
- {
-    const float criminalFactor = GetCriminalFactor();
-    const float todaysChance = God::GetInstance().GetTodaysChanceForCrime();
-    return (todaysChance * criminalFactor);
- }
-
-* Parameterlist variable should be prefixed with "p_", always use '''const''' and '''&''' as shown below. 
-* If possible the usage of pointers.
- public void <methodName>(const float& p_variableName)
-
-* Out variables should be prefixed with "o_"
- public void <methodName>(float& o_variableName)
-
-* Always start curly brackets on the line below a statement
- public <methodName>() 
- { 
-     // Code here
- }
 
 == Class ==
-
 * Class member variables
  float m_velocityVectorX;
 
@@ -137,10 +129,39 @@ Here will all the coding principles exist.
  }
 
 
+== Functions ==
+
+* Begin functions with a uppercase letters
+* Always fetch return data before return statement
+ float GetData()
+ {
+    const float returnData = GetSomeData();
+    return returnData;
+ }* Get coefficients/factors in the beginning of function
+* If multiplication with use of factors is done on return statement, use parenthesis.
+ float GetChanceOfCrime()
+ {
+    const float criminalFactor = GetCriminalFactor();
+    const float todaysChance = God::GetInstance().GetTodaysChanceForCrime();
+    return (todaysChance * criminalFactor);
+ }
+
+* Parameterlist variable should be prefixed with "p_", always use '''const''' and '''&''' as shown below. 
+* If possible the usage of pointers.
+ public void <functionName>(const float& p_variableName)
+
+* Out variables should be prefixed with "o_"
+ public void <functionName>(float& o_variableName)
+
+* Always start curly brackets on the line below a statement
+ public <functionName>() 
+ { 
+     // Code here
+ }
+
+
 == Enum ==
 * Prefer enum class over enum
-
-* Enum when in general
  enum class Weekday 
  { 
     MONDAY, 
@@ -170,31 +191,6 @@ Here will all the coding principles exist.
  else{ /* This else should never happend, I have not forgotten it. */ }
 
 
-== Preprocessing ==
-* As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
-
-* Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
-http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
-
-
-== Integer types ==
-* Prefer size_t over unsigned int
-* Use the following rules when choosing integer
- size_t over unsigned int
- otherwise signed int
-* If some special integer type is required, use the ones specified in the following include
- #include <cstdint>
-http://www.cplusplus.com/reference/cstdint/
-
-
-== Variable naming convention ==
-* Prefer long name instead of short name, we are all using IDEs anyway. 
- m_description > m_desc
-
-* Prefer easier to read code over file size.
- public void CalculateVectorX() > public void CalcVecX()
-
-
 == For loop ==
 * Text here
  void <functionName>(const std::vector<float>& myVector) {
@@ -206,7 +202,8 @@ http://www.cplusplus.com/reference/cstdint/
 
 
 == Strings ==
-* Always prefer std::string over char* or std::wstring etc etc
+* As much as practical, prefer std::string over char*
+* Optimizations can be made if string operations is identified as bottlenecks.
 
 
 == Lambda expressions ==
