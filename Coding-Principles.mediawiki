@@ -157,8 +157,9 @@ Here will all the coding principles exist.
 
 
 == General ==
-* 4 space insteads of tabs
 
+=== Tabs ===
+* 4 space insteads of tabs
 
 === Strings ===
 * Always prefer std::string over char* or std::wstring etc etc
