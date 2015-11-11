@@ -2,6 +2,13 @@ Here will all the coding principles exist.
 
 == Folder structure ==
 
+=== File names ===
+* File should have same name as the object inside, always starting with uppercase.
+* C++ header files should be appended with '''.hpp'''
+* C++ source files hould be appended with '''.cpp'''
+* C header files should be appended with '''.h'''
+* C header files should be appended with '''.c'''
+
 === Source code repository ===
  <repositoryRoot>
     readme.txt
@@ -14,15 +21,12 @@ Here will all the coding principles exist.
        Graphics
           Include
           Source
+       Memory
+          Include
+          Source
     Game
        Include
        Source
-
-== File names ==
-* C++ header files should be appended with '''.hpp'''
-* C++ source files hould be appended with '''.cpp'''
-* C header files should be appended with '''.h'''
-* C header files should be appended with '''.c'''
 
 === Resource repository ===
  <repositoryRoot>
@@ -33,7 +37,7 @@ Here will all the coding principles exist.
 
 == Method ==
 
-* Begin methods with a big letter
+* Begin methods with a uppercase letters
 * Always fetch return data before return statement
  float GetData()
  {
@@ -68,32 +72,39 @@ Here will all the coding principles exist.
 * Class member variables
  float m_velocityVectorX;
 
-* Something here text hej
+* Use initializer list in constructor for default values.
 * Always use virtual destructor
 * Always use override keyword when overriding
-
+* Public declaration before private declaration
+* Simple get/set functions  can be declared in .header file
+* Simple get functions should be declared '''const'''
  class MyClass : public AnotherClass
  {
  
  public: 
- MyClass() : value1(0.0f), value2(1.0f)
- {
-    // Use initialize list in constructors
- }
- virtual ~MyClass();
+    MyClass() : value1(0.0f), value2(1.0f) // Default constructor
+    {
+       // Use initialize list in constructors
+       // The definitions of the default constructor should reside within the .cpp file
+       //   ,however, I could not do that easily here.
+    }
+    virtual ~MyClass();
  
- void OverrideThisMethod() override;
- virtual void OverrideYetMethodAndLetSubClassOverride() override;
+    void OverrideThisMethod() override;
+    virtual void OverrideYetMethodAndLetSubClassOverride() override;
  
+    GetValue1() const { return m_value1; }
+    SetValue1(const float& p_value) { m_value1 = p_value; }
+
  private:
- float value1;
- float value2;
+    float m_value1;
+    float m_value2;
  };
 
 
 == Struct ==
 * Avoid pointers in structs
-* Skip Inititalize, prefer constructor with arguments
+* Skip inititalize, prefer constructor with arguments
 * Skip virtual destructor
 
  struct MyStruct
