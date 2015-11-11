@@ -19,10 +19,10 @@ Here will all the coding principles exist.
        Source
 
 == File names ==
-* C++ header files should be appended with .hpp
-* C++ source files hould be appended with .cpp
-* C header files should be appended.h
-* C header files should be appended.c
+* C++ header files should be appended with '''.hpp'''
+* C++ source files hould be appended with '''.cpp'''
+* C header files should be appended with '''.h'''
+* C header files should be appended with '''.c'''
 
 === Resource repository ===
  <repositoryRoot>
