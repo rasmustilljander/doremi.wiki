@@ -186,7 +186,7 @@ http://www.cplusplus.com/reference/cstdint/
 
 == Try / catch ==
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
- // This first method can be replaced with the second method
+* The second method structure can replace the first one and the code will actually be faster as it does not create any branches within the method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.
  void <methodName>() 
  {
     MyObject* myObject = FetchMyObjectPointerFromDB();
@@ -196,8 +196,6 @@ http://www.cplusplus.com/reference/cstdint/
     }
  }
  
- // This code will actually be faster as it does not create any branches within this method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.  
- http://stackoverflow.com/questions/16784601/does-try-catch-block-decrease-performance
  void <methodName>() 
  {
     try  {
