@@ -120,15 +120,6 @@ Here will all the coding principles exist.
  };
 
 
-== For loop ==
-* 
- void <functionName>(const std::vector<float>& myVector) {
-    const size_t
- }
-
-== Namespaces ==
-
-
 == Conditional statements ==
 * Always use brackets even though there is only one execution
  if(<condition>)
@@ -157,6 +148,15 @@ Here will all the coding principles exist.
 
 
 == General ==
+
+=== For loop ===
+* Text here
+ void <functionName>(const std::vector<float>& myVector) {
+    const size_t
+ }
+
+== Namespaces ==
+* Text here
 
 === Tabs ===
 * 4 space insteads of tabs
