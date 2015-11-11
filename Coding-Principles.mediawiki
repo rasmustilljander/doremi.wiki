@@ -154,6 +154,7 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 * If some special integer type is required, use the ones specified in <cstdint>
 http://www.cplusplus.com/reference/cstdint/
 
+
 == Variable naming convention ==
 * Prefer long name instead of short name, we are all using IDEs anyway. 
  m_description > m_desc
@@ -161,10 +162,11 @@ http://www.cplusplus.com/reference/cstdint/
 * Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVecX()
 
+
 == For loop ==
 * Text here
  void <functionName>(const std::vector<float>& myVector) {
-    const size_t 
+    const size_t
  }
 
 
