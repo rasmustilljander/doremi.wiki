@@ -185,6 +185,7 @@ http://www.cplusplus.com/reference/cstdint/
 
 == Conditional statements ==
 * Always use brackets even though there is only one execution
+* Always start curly brackets on the line below a statement
  if(<condition>)
  {
      myFunction();
