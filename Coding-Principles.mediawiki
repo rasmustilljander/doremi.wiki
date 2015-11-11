@@ -155,7 +155,6 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 http://www.cplusplus.com/reference/cstdint/
 
 == Variable naming convention ==
-
 * Prefer long name instead of short name, we are all using IDEs anyway. 
  m_description > m_desc
 
