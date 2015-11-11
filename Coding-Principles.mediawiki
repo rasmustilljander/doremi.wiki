@@ -148,10 +148,11 @@ Here will all the coding principles exist.
 
 == Integer types ==
 * Prefer size_t over unsigned int
-* Define if signed / unsigned
-
-* Use the integers as specified in <cstdint>
-* Link HERE
+* Use the following rules when choosing integer
+ size_t over unsigned int
+ otherwise signed int
+* If some special integer type is required, use the ones specified in <cstdint>
+http://www.cplusplus.com/reference/cstdint/
  
 == Variable naming convention ==
 
