@@ -18,22 +18,40 @@ Here will all the coding principles exist.
        Include
        Source
 
+== File names ==
+* C++ header files should be appended with .hpp
+* C++ source files hould be appended with .cpp
+* C header files should be appended.h
+* C header files should be appended.c
 
 === Resource repository ===
  <repositoryRoot>
 
 
+== Variables ==
+
+
 == Method ==
 
-* Define constants factor at the beginning
- float chanceOfCrime()
+* Begin methods with a big letter
+* Always fetch return data before return statement
+ float GetData()
  {
-    const float criminalFactor = 0.10f;
-    const std::string reason = God::getInstance().get();
-    return reason * criminalFactor;
+    const float returnData = GetSomeData();
+    return returnData;
  }
 
-* Parameterlist variable should be prefixed with "p_"
+* Get coefficients/factors in the beginning of methods
+* If multiplication with use of factors is done on return statement, use parenthesis.
+ float GetChanceOfCrime()
+ {
+    const float criminalFactor = GetCriminalFactor();
+    const float todaysChance = God::GetInstance().GetTodaysChanceForCrime();
+    return (todaysChance * criminalFactor);
+ }
+
+* Parameterlist variable should be prefixed with "p_", always use '''const''' and '''&''' as shown below. 
+* If possible the usage of pointers.
  public void <methodName>(const float& p_variableName)
 
 * Out variables should be prefixed with "o_"
@@ -101,18 +119,14 @@ Here will all the coding principles exist.
     SUNDAY 
  };
 
-* Enum if used with bitmask logic
- enum class SubSystem
- { 
-    GRAPICHS = 1, 
-    SOUND = 2, 
-    MEMORY_MANAGEMENT = 4,
-    ALL = GRAPICHS | SOUND | MEMORY_MANAGEMENT
- };
-
 
 == For loop ==
+* 
+ void <functionName>(const std::vector<float>& myVector) {
+    const size_t
+ }
 
+== Namespaces ==
 
 
 == Conditional statements ==
