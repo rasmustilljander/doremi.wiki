@@ -57,6 +57,8 @@ Here will all the coding principles exist.
 * Prefer easier to read code over file size.
  public void CalculateVectorX() > public void CalcVecX()
 
+== Tabs ==
+* 4 space insteads of tabs
 
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
@@ -78,6 +80,15 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 * If some special integer type is required, use the ones specified in the following include
  #include <cstdint>
 http://www.cplusplus.com/reference/cstdint/
+
+
+=== Strings ===
+* As much as practical, prefer std::string over char*
+* Optimizations can be made if string operations is identified as bottlenecks.
+
+
+=== Lambda expressions ===
+* Should we use or not?
 
 
 == Class ==
@@ -196,19 +207,6 @@ http://www.cplusplus.com/reference/cstdint/
  void <functionName>(const std::vector<float>& myVector) {
     const size_t
  }
-
-== Tabs ==
-* 4 space insteads of tabs
-
-
-== Strings ==
-* As much as practical, prefer std::string over char*
-* Optimizations can be made if string operations is identified as bottlenecks.
-
-
-== Lambda expressions ==
-* Should we use or not?
-
 
 == Try / catch ==
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
