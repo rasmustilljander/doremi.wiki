@@ -256,7 +256,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  
     GetValue1() const { return m_value1; }
     SetValue1(const float& p_value) { m_value1 = p_value; }
-
+ 
  private:
     float m_value1;
     float m_value2;
@@ -355,7 +355,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
        PerformActionOnMyObject(myObject);
     }
  }
-
+ 
  void <methodName>() 
  {
     try  {
