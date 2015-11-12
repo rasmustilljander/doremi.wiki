@@ -107,6 +107,8 @@ Here will all the coding principles exist.
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
+* Things such as typedef to increase readability might be OK. This might need some discussing. 
+
 * Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
 http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 
@@ -114,6 +116,15 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 === Variables in general ===
 * Always define variables as const if possible.
 * Avoid pointers as much as it is practical.
+* Avoid global variables as much as possible.
+* Member variable prefix m_
+ m_myVariableName
+* Parameter variable p_
+ p_myVariableName
+* Parameter out variable prefix o_
+ o_myVariableName
+* Global variables prefix g_
+ g_myVariableName
 
 
 === Integer types ===
@@ -133,7 +144,29 @@ http://www.cplusplus.com/reference/cstdint/
 
 === Lambda expressions ===
 * Should we use or not?
+http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
+
+=== Documentation ===
+* Every public function should be documented.
+* Everything in public interfaces should be documented.
+* Use the following style for writing code documentation.
+* We should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
+
+* Example of JavaDoc style for member variables in public interfaces
+ /**
+ * This float
+ */
+ float m_floatValue;
+
+* Example of JavaDoc style for public functions.
+ /**
+ *
+ */
+ void MyMethod();
+
+=== Logging ===
+* We should use logging TODO
 
 == Class ==
 * Class member variables
