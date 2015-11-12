@@ -286,7 +286,9 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  {
     const float returnData = GetSomeData();
     return returnData;
- }* Get coefficients/factors in the beginning of function
+ }
+
+* Get coefficients/factors in the beginning of function
 * If multiplication with use of factors is done on return statement, use parenthesis.
  float GetChanceOfCrime()
  {
