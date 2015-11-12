@@ -104,6 +104,19 @@ Here will all the coding principles exist.
 === Tabs ===
 * 4 space insteads of tabs
 
+=== Whitespace and newlines ===
+* One newline between function definitions.
+* Avoid unnecessary newlines, keep the code clean and tidy.
+
+
+==== Scalar operations ====
+* Always have a space before and after an operator
+* Do not use space between variables and parenthesis.
+ float a = b = c = 5.0f;
+ a + b
+ a * (b + c)
+
+
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
