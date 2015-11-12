@@ -148,7 +148,7 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
                      const float& p_floatThree, const float& p_floatFour);
 
 === Comments ===
-* NEVER LEAVE CODE IN COMMENTS FOR COMMITS.
+* NEVER PUSH CODE WHICH STILL RESIDED IN COMMENTS.
 ** Instead delete the code, it is saved in the commit history anyway.
 * Rules for documentation comments, see Documentation part.
 * Comments that use //
@@ -184,7 +184,7 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
  }
 
 === Preprocessing ===
-* As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
+* Avoid macros and custom defines as much as possible, both from our project and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
 * Things such as typedef to increase readability might be OK. This might need some discussing. (NOT SURE ABOUT THIS ONE)
 
@@ -222,7 +222,7 @@ http://www.cplusplus.com/reference/cstdint/
 
 
 === Lambda expressions ===
-* Should we use or not?
+* Skip lambda in this project
 http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
@@ -258,8 +258,11 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 * Use initializer list in constructor for default values.
 * Always use virtual destructor
 * Always use override keyword when overriding
-* Public declaration before private declaration
-* Simple get/set functions  can be declared in .header file
+* Declare order
+** Public declaration 
+** Protected declaration
+** Private declaration
+* Simple get/set functions  should be declared and defined in .header file
 * Simple get/set functions can be oneliners
 * Simple get functions should be declared '''const'''
  class MyClass : public AnotherClass
@@ -381,7 +384,8 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
  void <methodName>() 
  {
-    try  {
+    try  
+    {
        MyObject* myObject = FetchMyObjectPointerFromDB();
        PerformActionOnMyObject(myObject);
     }
@@ -394,7 +398,8 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 == For loop ==
 * If possible, specify length of loop before engaging loop.
 * Use ++i over i++
- void IterateMyVector(const std::vector<float>& myVector) {
+ void IterateMyVector(const std::vector<float>& myVector) 
+ {
     const size_t length = myVector.size();
     for(size_t i = 0; i < length; ++i)
     {
