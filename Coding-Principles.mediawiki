@@ -142,6 +142,7 @@ Here will all the coding principles exist.
 ** Should not end with a dot (.) (NOT SURE ABOUT THIS ONE)
 ** Can be placed above a statement
 ** Can be placed after a statement
+
  public void MyFunction() // This is a comment
  {
     // Code here
