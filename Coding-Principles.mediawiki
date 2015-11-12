@@ -109,7 +109,7 @@ Here will all the coding principles exist.
 * Avoid unnecessary newlines, keep the code clean and tidy.
 
 
-==== Scalar operations ====
+==== Whitespace and operators ====
 * Always have a space before and after an operator
 * Do not use space between variables and parenthesis.
  float a = b = c = 5.0f;
