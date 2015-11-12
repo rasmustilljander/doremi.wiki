@@ -4,6 +4,8 @@ Here will all the coding principles exist.
 
 === File names ===
 * File should have same name as the object inside, always starting with uppercase.
+** Only one class per file
+** Only one struct per file ?? TODO 
 * C++ header files should be appended with '''.hpp'''
 * C++ source files hould be appended with '''.cpp'''
 * C header files should be appended with '''.h'''
