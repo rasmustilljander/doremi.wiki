@@ -107,7 +107,16 @@ Here will all the coding principles exist.
 
 === Including and Forward declarations ===
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
-* 
+* Include using <> brackers over ""
+ #include <GameEngine/Physics/Include/PhysicsManager>
+http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename
+
+* Include order
+** Include other projectspecific includes first
+** Then include third party includes
+** Include standard libraries last
+#include <GameEngine/Physics/>
+
 
 
 === Newlines ===
@@ -115,7 +124,7 @@ Here will all the coding principles exist.
 * Avoid unnecessary newlines, keep the code clean and tidy.
 
 
-=== Whitespace ===
+=== Whitespace and operators ===
 * Avoid unnecessary whitespace
 ** For example, do not have whitespace after the end of code on a line. 
 * Always have a space before and after an operator.
@@ -124,16 +133,11 @@ Here will all the coding principles exist.
  a + b
  a * (b + c)
 
-* For paramterlists put the comma after each statement followed by a space.
- float a = b = c = 5.0f;
- MyFunctionCall(a, b, c);
-
-
 === Rowlengths ===
 * Determine a max row length.
 * If the rows becomes longer, newlines can be used to split the line. Putting a statement on multiple lines is undefined as it depends on the situation. Ergo, do whatever you feel fits most.
- void MyLongFunction(const float& p_floatOne, const float& p_floatTwo, 
-                     const float& p_floatThree, const float& p_floatFour);
+ void MyLongFunction(const float& p_floatOne, const float& p_floatOne, 
+                     const float& p_floatOne, const float& p_floatOne
 
 === Comments ===
 * NEVER LEAVE CODE IN COMMENTS FOR COMMITS.
@@ -146,13 +150,13 @@ Here will all the coding principles exist.
 ** Should not end with a dot (.). (NOT SURE ABOUT THIS ONE)
 ** Can be placed above a statement.
 ** Can be placed after a statement.
- void MyFunction() // This is a comment
+ public void MyFunction() // This is a comment
  {
     // Code here
  }
-
+ 
  // This is also a comment
- void MyOtherFunction()
+ public void MyOtherFunction()
  {
     // Code here
  }
@@ -161,15 +165,6 @@ Here will all the coding principles exist.
 ** Should span multiple row, otherwise use //
 ** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
 ** Should end with a dot (.)
- /* 
- * This is a comment with can be followed more as a 
- * sentence, which can explain the design and the usage
- * of this method or statement.
- */
- void MyOtherFunction()
- {
-    // Code here
- }
 
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
@@ -217,19 +212,18 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 === Documentation ===
 * Every public function should be documented.
 * Everything in public interfaces should be documented.
-* We can use Doxygen for generating documentation, Torbjörn will be happy (And a good experience as one must do this professionally)
-* If we use Doxygen, we should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
-*
+* Use the following style for writing code documentation.
+* We should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
+
 * Example of JavaDoc style for member variables in public interfaces
  /**
- * This float has the value which is very important to cats.
+ * This float
  */
  float m_floatValue;
 
 * Example of JavaDoc style for public functions.
  /**
- * This function is supposed to be called once for each thread 
- * each update. If it is not called correctly the universe will explode.
+ *
  */
  void MyMethod();
 
@@ -266,7 +260,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  
     GetValue1() const { return m_value1; }
     SetValue1(const float& p_value) { m_value1 = p_value; }
- 
+
  private:
     float m_value1;
     float m_value2;
@@ -296,9 +290,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  {
     const float returnData = GetSomeData();
     return returnData;
- }
-
-* Get coefficients/factors in the beginning of function
+ }* Get coefficients/factors in the beginning of function
 * If multiplication with use of factors is done on return statement, use parenthesis.
  float GetChanceOfCrime()
  {
@@ -356,7 +348,6 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 == Try / catch ==
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
 * The second method structure can replace the first one and the code will actually be faster as it does not create any branches within the method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.
-
  void <methodName>() 
  {
     MyObject* myObject = FetchMyObjectPointerFromDB();
@@ -365,7 +356,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
        PerformActionOnMyObject(myObject);
     }
  }
-
+ 
  void <methodName>() 
  {
     try  {
@@ -377,6 +368,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
        // Code here
     }    
  }
+
 
 == For loop ==
 * If possible, specify length of loop before engaging loop.
