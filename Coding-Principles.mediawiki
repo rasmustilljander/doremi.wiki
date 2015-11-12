@@ -105,7 +105,7 @@ Here will all the coding principles exist.
 * 4 space insteads of tabs
 * Remember to put this in Visual studio
 
-=== Including and Forward declarations ===
+=== Include and forward declarations ===
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
 * Include using <> brackers over ""
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
