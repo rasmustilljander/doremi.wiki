@@ -146,13 +146,13 @@ Here will all the coding principles exist.
 ** Should not end with a dot (.). (NOT SURE ABOUT THIS ONE)
 ** Can be placed above a statement.
 ** Can be placed after a statement.
- public void MyFunction() // This is a comment
+ void MyFunction() // This is a comment
  {
     // Code here
  }
- 
+
  // This is also a comment
- public void MyOtherFunction()
+ void MyOtherFunction()
  {
     // Code here
  }
@@ -161,6 +161,15 @@ Here will all the coding principles exist.
 ** Should span multiple row, otherwise use //
 ** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
 ** Should end with a dot (.)
+ /* 
+ * This is a comment with can be followed more as a 
+ * sentence, which can explain the design and the usage
+ * of this method or statement.
+ */
+ void MyOtherFunction()
+ {
+    // Code here
+ }
 
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
