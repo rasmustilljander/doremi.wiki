@@ -366,7 +366,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
        // Code here
     }    
  }
- 
+
 == For loop ==
 * If possible, specify length of loop before engaging loop.
 * Use ++i over i++
