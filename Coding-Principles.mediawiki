@@ -132,8 +132,8 @@ Here will all the coding principles exist.
 === Rowlengths ===
 * Determine a max row length.
 * If the rows becomes longer, newlines can be used to split the line. Putting a statement on multiple lines is undefined as it depends on the situation. Ergo, do whatever you feel fits most.
- void MyLongFunction(const float& p_floatOne, const float& p_floatOne, 
-                     const float& p_floatOne, const float& p_floatOne
+ void MyLongFunction(const float& p_floatOne, const float& p_floatTwo, 
+                     const float& p_floatThree, const float& p_floatFour);
 
 === Comments ===
 * NEVER LEAVE CODE IN COMMENTS FOR COMMITS.
