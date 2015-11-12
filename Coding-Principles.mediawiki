@@ -115,7 +115,7 @@ Here will all the coding principles exist.
 * Avoid unnecessary newlines, keep the code clean and tidy.
 
 
-=== Whitespace and operators ===
+=== Whitespace ===
 * Avoid unnecessary whitespace
 ** For example, do not have whitespace after the end of code on a line. 
 * Always have a space before and after an operator.
@@ -123,6 +123,11 @@ Here will all the coding principles exist.
  float a = b = c = 5.0f;
  a + b
  a * (b + c)
+
+* For paramterlists put the comma after each statement followed by a space.
+ float a = b = c = 5.0f;
+ MyFunctionCall(a, b, c);
+
 
 === Rowlengths ===
 * Determine a max row length.
