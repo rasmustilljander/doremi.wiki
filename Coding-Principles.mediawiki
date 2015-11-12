@@ -217,18 +217,19 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 === Documentation ===
 * Every public function should be documented.
 * Everything in public interfaces should be documented.
-* Use the following style for writing code documentation.
-* We should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
-
+* We can use Doxygen for generating documentation, Torbjörn will be happy (And a good experience as one must do this professionally)
+* If we use Doxygen, we should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
+*
 * Example of JavaDoc style for member variables in public interfaces
  /**
- * This float
+ * This float has the value which is very important to cats.
  */
  float m_floatValue;
 
 * Example of JavaDoc style for public functions.
  /**
- *
+ * This function is supposed to be called once for each thread 
+ * each update. If it is not called correctly the universe will explode.
  */
  void MyMethod();
 
