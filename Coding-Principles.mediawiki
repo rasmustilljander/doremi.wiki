@@ -107,8 +107,15 @@ Here will all the coding principles exist.
 
 === Including and Forward declarations ===
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
-* 
+* Include using <> brackers over ""
+ #include <GameEngine/Physics/Include/PhysicsManager>
+http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename
 
+* Include order
+** Include other projectspecific includes first
+** Then include third party includes
+** Include standard libraries last
+ #include <GameEngine/Physics/Include/SomeManager.hpp>
 
 === Newlines ===
 * One newline between function definitions.
