@@ -157,7 +157,6 @@ Here will all the coding principles exist.
 ** Should span multiple row, otherwise use //
 ** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
 ** Should end with a dot (.)
- 
 
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
