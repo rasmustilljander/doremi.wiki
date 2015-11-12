@@ -115,8 +115,13 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 ** Include other projectspecific includes first
 ** Then include third party includes
 ** Include standard libraries last
+ // Project specific
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
+
+ // Third party
  #include <Bullet/SomeManager.hpp>
+
+ // Standard libraries
  #include <string>
 
 
