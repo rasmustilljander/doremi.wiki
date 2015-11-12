@@ -103,6 +103,7 @@ Here will all the coding principles exist.
 
 === Tabs ===
 * 4 space insteads of tabs
+* Remember to put this in Visual studio
 
 === Whitespace and newlines ===
 * One newline between function definitions.
@@ -178,8 +179,10 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  */
  void MyMethod();
 
+
 === Logging ===
 * We should use logging TODO
+
 
 == Class ==
 * Class member variables
