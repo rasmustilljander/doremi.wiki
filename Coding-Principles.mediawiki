@@ -117,9 +117,8 @@ Here will all the coding principles exist.
 
 ==== Whitespace and operators ====
 * Avoid unnecessary whitespace
- 
-
-* Always have a space before and after an operator
+** For example, do not have whitespace after the end of code on a line. 
+* Always have a space before and after an operator.
 * Do not use space between variables and parenthesis.
  float a = b = c = 5.0f;
  a + b
@@ -142,7 +141,6 @@ Here will all the coding principles exist.
 ** Should not end with a dot (.) (NOT SURE ABOUT THIS ONE)
 ** Can be placed above a statement
 ** Can be placed after a statement
-
  public void MyFunction() // This is a comment
  {
     // Code here
@@ -162,7 +160,7 @@ Here will all the coding principles exist.
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
-* Things such as typedef to increase readability might be OK. This might need some discussing. 
+* Things such as typedef to increase readability might be OK. This might need some discussing. (NOT SURE ABOUT THIS ONE)
 
 * Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
 http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
