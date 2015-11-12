@@ -123,7 +123,6 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
  
  // Standard libraries
  #include <string>
- 
 
 === Newlines ===
 * One newline between function definitions.
