@@ -105,18 +105,59 @@ Here will all the coding principles exist.
 * 4 space insteads of tabs
 * Remember to put this in Visual studio
 
+=== Including and Forward declarations ===
+* Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
+* 
+
+
 === Whitespace and newlines ===
 * One newline between function definitions.
 * Avoid unnecessary newlines, keep the code clean and tidy.
 
 
 ==== Whitespace and operators ====
+* Avoid unnecessary whitespace
+ 
+
 * Always have a space before and after an operator
 * Do not use space between variables and parenthesis.
  float a = b = c = 5.0f;
  a + b
  a * (b + c)
 
+=== rowlengths and operators ===
+* Determine a max row length.
+* If the rows becomes longer, newlines can be used to split the line. Putting a statement on multiple lines is undefined as it depends on the situation. Ergo, do whatever you feel fits most.
+ void MyLongFunction(const float& p_floatOne, const float& p_floatOne, 
+                     const float& p_floatOne, const float& p_floatOne
+
+=== Comments ===
+* NEVER LEAVE CODE IN COMMENTS FOR COMMITS
+** Instead delete the code, it is saved in the commit history anyway
+* Rules for documentation comments, see Documentation part
+* Comments that use //
+** Should be short and concise
+** Should start with a space after the slashes
+** Should start with uppercase
+** Should not end with a dot (.) (NOT SURE ABOUT THIS ONE)
+** Can be placed above a statement
+** Can be placed after a statement
+ public void MyFunction() // This is a comment
+ {
+    // Code here
+ }
+ 
+ // This is also a comment
+ public void MyOtherFunction()
+ {
+    // Code here
+ }
+
+* Comments that use  /* */
+** Should span multiple row, otherwise use //
+** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
+** Should end with a dot (.)
+ 
 
 === Preprocessing ===
 * As much as possible, avoid macros and custom defines, both from us and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
@@ -184,7 +225,6 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 * We should use logging TODO
 
 * Logging lines can be done as oneliners
-
 
 == Class ==
 * Class member variables
