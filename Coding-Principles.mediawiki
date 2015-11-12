@@ -344,6 +344,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 == Try / catch ==
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
 * The second method structure can replace the first one and the code will actually be faster as it does not create any branches within the method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.
+
  void <methodName>() 
  {
     MyObject* myObject = FetchMyObjectPointerFromDB();
@@ -364,8 +365,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
        // Code here
     }    
  }
-
-
+ 
 == For loop ==
 * If possible, specify length of loop before engaging loop.
 * Use ++i over i++
