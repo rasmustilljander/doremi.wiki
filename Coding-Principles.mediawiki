@@ -260,6 +260,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 * Always use override keyword when overriding
 * Public declaration before private declaration
 * Simple get/set functions  can be declared in .header file
+* Simple get/set functions can be oneliners
 * Simple get functions should be declared '''const'''
  class MyClass : public AnotherClass
  {
