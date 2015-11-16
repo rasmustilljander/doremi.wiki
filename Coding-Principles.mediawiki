@@ -108,6 +108,7 @@ Here will all the coding principles exist.
 * Remember to put this in Visual studio
 
 === Include and forward declarations ===
+* Includes should always use forward slash, never backwards slash.
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
 * Include using <> brackers over ""
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
