@@ -5,7 +5,8 @@ Here will all the coding principles exist.
 === File names ===
 * File should have same name as the object inside, always starting with uppercase.
 ** Only one class per file
-** Only one struct per file ?? TODO 
+** Only one struct per file
+*** However, logically connected structs may be placed in the same file.
 * C++ header files should be appended with '''.hpp'''
 * C++ source files hould be appended with '''.cpp'''
 * C header files should be appended with '''.h'''
@@ -56,16 +57,16 @@ Here will all the coding principles exist.
 * Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace.
  namespace <EngineName> 
  {
- namespace <EngineSubsystemName> 
- {
- // Code here
- }
+    namespace <EngineSubsystemName> 
+    {
+       // Code here
+    }
  }
 
 * Lastly, the game should have its own namespace
  namespace <GameName>
  {
- // Code here
+    // Code here
  }
 
 === Resource repository ===
@@ -97,6 +98,8 @@ Here will all the coding principles exist.
 
 == General stuff ==
 === Variable naming convention ===
+* Always use English over any other language.
+* Avoid å, ä, ö in the source code, both code and comments should be free of theese.
 * Prefer long name instead of short name, we are all using IDEs anyway. 
  m_description > m_desc
 
@@ -106,6 +109,10 @@ Here will all the coding principles exist.
 === Tabs ===
 * 4 space insteads of tabs
 * Remember to put this in Visual studio
+
+=== Header guard ===
+* Prefer #pragma once
+** It is easer to switch if we have the same standard at the beginning.
 
 === Include and forward declarations ===
 * Includes should always use forward slash, never backwards slash.
@@ -124,11 +131,26 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
  #include <Bullet/SomeManager.hpp>
  // Standard libraries
  #include <string>
+ 
+* Including within a project
+** Use relative includes which starts from project root
+ #include <Component/SpecificComponent.hpp>
+ 
+* Including from another project
+** Use relative paths which starts from repository root
+ #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
+ 
+* Including within a project but expose file to other projects, should only be interfaces etc.
+** Use relative paths which starts from repository root
+ #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
 
 === Newlines ===
 * One newline between function definitions.
 * Avoid unnecessary newlines, keep the code clean and tidy.
 
+=== Casts ===
+* Avoid C-style casts, instead prefer '''static_cast''' or '''dynamic_cast'''
+http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-cast
 
 === Whitespace ===
 * Avoid unnecessary whitespace
@@ -198,6 +220,9 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 === Variables in general ===
 * Always define variables as const if possible.
 * Avoid pointers as much as it is practical.
+** When pointers are neccessary, instead try to use '''shared_ptr'''
+http://en.cppreference.com/w/cpp/memory/shared_ptr
+
 * Avoid global variables as much as possible.
 * Member variable prefix m_
  m_myVariableName
@@ -230,25 +255,51 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
 === Documentation ===
+* Documentation is written in .hpp files.
+** Never write function documentation in .cpp files.
+** Comments for the content of functions should reside in .cpp files.
 * Every public function should be documented.
+** Private function can be documented, if so, do this in .hpp files.
 * Everything in public interfaces should be documented.
+* Documentation is done above the method or variable in question.
 * We can use Doxygen for generating documentation, Torbjörn will be happy (And a good experience as one must do this professionally)
 * If we use Doxygen, we should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
-*
 * Example of JavaDoc style for member variables in public interfaces
  /**
- * This float has the value which is very important to cats.
+    This float has the value which is very important to cats.
  */
  float m_floatValue;
 
 * Example of JavaDoc style for public functions.
  /**
- * This function is supposed to be called once for each thread 
- * each update. If it is not called correctly the universe will explode.
+    This function is supposed to be called once for each thread each update. If it is not called correctly the universe will explode.
  */
  void MyMethod();
 
-
+=== License ===
+* We use the MIT License, it should be included at the top of every file like this
+ The MIT License (MIT)
+ 
+ Copyright (c) 2015 Eric Ahlström, John Bergsten, Lucas Holmqvist, Simon Hyltegård, Christian Markowicz, Rebecca Künkel, Rasmus Tilljander, Joakim Westgren, Konrad Öhman
+ 
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ 
+ The above copyright notice and this permission notice shall be included in all
+ copies or substantial portions of the Software.
+ 
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+ 
 === Logging ===
 * We should use logging TODO
 
@@ -351,7 +402,23 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     SUNDAY 
  };
 
-
+* When enums is supposed to be use in combination with bitoperation we instead choose plain enums.
+** However, when a enum is used, create a namespace with the name and append the enum with "real".
+** The name of the file is then the same as the namespace, thus the usage of a regular enum becomes close to a enum class.
+ namespace WeekdayEnum
+ {
+    enum class WeekdayEnumReal
+    { 
+       MONDAY = 1, 
+       TUESDAY = 2, 
+       WEDNESDAY = 4, 
+       THURSDAY = 8, 
+       FRIDAY = 16, 
+       SATURDAY = 32, 
+       SUNDAY = 64 
+    };
+ }
+ 
 == Conditional statements ==
 * Always use brackets even though there is only one execution
 * Always start curly brackets on the line below a statement
