@@ -150,11 +150,11 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 * Including within a project
 ** Use relative includes which starts from project root
  #include <Component/SpecificComponent.hpp>
- 
+
 * Including from another project
 ** Use relative paths which starts from repository root
  #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
- 
+
 * Including within a project but expose file to other projects, should only be interfaces etc.
 ** Use relative paths which starts from repository root
  #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
