@@ -17,7 +17,7 @@ Here will all the coding principles exist.
     CMakeLists.txt
     Do-Re-Mi-Engine
        CMakeLists.txt
-	   Audio
+       Audio
           CMakeLists.txt
           Include
           Source
@@ -25,7 +25,7 @@ Here will all the coding principles exist.
           CMakeLists.txt
           Include
           Source
-	   Graphics
+       Graphics
           CMakeLists.txt
           Include
           Source
@@ -41,7 +41,7 @@ Here will all the coding principles exist.
           CMakeLists.txt
           Include
           Source
-	   Script
+       Script
           CMakeLists.txt
           Include
           Source
