@@ -15,11 +15,17 @@ Here will all the coding principles exist.
 === Source code repository ===
  <repositoryRoot>
     CMakeLists.txt
-    Engine
+    Do-Re-Mi-Engine
        CMakeLists.txt
-       Include
-       Source
-       Graphics
+	   Audio
+          CMakeLists.txt
+          Include
+          Source
+       Core
+          CMakeLists.txt
+          Include
+          Source
+	   Graphics
           CMakeLists.txt
           Include
           Source
@@ -35,14 +41,23 @@ Here will all the coding principles exist.
           CMakeLists.txt
           Include
           Source
-       Sound
+	   Script
           CMakeLists.txt
           Include
           Source
-    Game
-       CMakeLists.txt
-       Include
-       Source
+    Do-Re-Mi
+       Client
+          CMakeLists.txt
+          Include
+          Source
+       Core
+          CMakeLists.txt
+          Include
+          Source
+       Server
+          CMakeLists.txt
+          Include
+          Source
 
 === Namespaces ===
 * Never specify '''using namespace xxx;''' within a header file.
@@ -51,7 +66,7 @@ Here will all the coding principles exist.
 * If a file is located within the Engine it should define its code to exist within the following namespace
  namespace <EngineName> 
  {
- // Code here
+    // Code here
  }
 
 * Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace.
@@ -167,7 +182,7 @@ http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-
 
 
 === Rowlengths ===
-* Determine a max row length.
+* Max rowlength has been determined to be 100.
 * If the rows becomes longer, newlines can be used to split the line. Putting a statement on multiple lines is undefined as it depends on the situation. Ergo, do whatever you feel fits most.
  void MyLongFunction(const float& p_floatOne, const float& p_floatTwo, 
                      const float& p_floatThree, const float& p_floatFour);
@@ -302,7 +317,6 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  
 === Logging ===
 * We should use logging TODO
-
 * Logging lines can be done as oneliners
 
 == Class ==
@@ -320,9 +334,8 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 * Simple get/set functions can be oneliners
 * Simple get functions should be declared '''const'''
  class MyClass : public AnotherClass
- {
- 
- public: 
+ { 
+    public: 
     MyClass() : value1(0.0f), value2(1.0f) // Default constructor
     {
        // Use initialize list in constructors
@@ -337,7 +350,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     GetValue1() const { return m_value1; }
     SetValue1(const float& p_value) { m_value1 = p_value; }
  
- private:
+    private:
     float m_value1;
     float m_value2;
  };
@@ -362,6 +375,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 * Begin functions with a uppercase letters
 * Always fetch return data before return statement
+** Wrappers and interfaces that call yet another method may return as oneliners.
  float GetData()
  {
     const float returnData = GetSomeData();
@@ -432,6 +446,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  }
 
 * Always have else clause to conditions
+** Empty else clauses should contain a comment and can be oneliners.
  if(<condition>)
  {
     // Code
@@ -467,7 +482,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 == For loop ==
 * If possible, specify length of loop before engaging loop.
-* Use ++i over i++
+* Use ++i instead of i++
  void IterateMyVector(const std::vector<float>& myVector) 
  {
     const size_t length = myVector.size();
