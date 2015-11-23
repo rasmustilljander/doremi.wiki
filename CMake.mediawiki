@@ -1,3 +1,5 @@
+= Folder structure
+
 * doremi/
 
 ** A CMakeLists.txt
@@ -37,6 +39,8 @@
 ** Q create_source_group.cmake
 
 ** R FindDirectX11.cmake
+
+= Details per file
 
 == A 
 The main file of all the cmake files in the project. It sets settings as debug/release and 32/64 bit. It also tells CMake where to look for other CMake files, and it builds meta data regardining external dependencies.
