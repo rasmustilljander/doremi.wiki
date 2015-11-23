@@ -1,5 +1,4 @@
 * doremi
-
 ** A CMakeLists.txt
 
 ** B Doremi/Client/CMakeLists.txt
