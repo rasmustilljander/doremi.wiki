@@ -12,53 +12,6 @@ Here will all the coding principles exist.
 * C header files should be appended with '''.h'''
 * C header files should be appended with '''.c'''
 
-=== Source code repository ===
- <repositoryRoot>
-    CMakeLists.txt
-    Do-Re-Mi-Engine
-       CMakeLists.txt
-       Audio
-          CMakeLists.txt
-          Include
-          Source
-       Core
-          CMakeLists.txt
-          Include
-          Source
-       Graphics
-          CMakeLists.txt
-          Include
-          Source
-       Memory
-          CMakeLists.txt
-          Include
-          Source
-       Network
-          CMakeLists.txt
-          Include
-          Source
-       Physics
-          CMakeLists.txt
-          Include
-          Source
-       Script
-          CMakeLists.txt
-          Include
-          Source
-    Do-Re-Mi
-       Client
-          CMakeLists.txt
-          Include
-          Source
-       Core
-          CMakeLists.txt
-          Include
-          Source
-       Server
-          CMakeLists.txt
-          Include
-          Source
-
 === Namespaces ===
 * Never specify '''using namespace xxx;''' within a header file.
 * Specification for using specific namespaces should be done within each scope (function).
