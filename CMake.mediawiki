@@ -1,6 +1,6 @@
-* doremi
+* doremi/
 
-** A CMakeLists
+** A CMakeLists.txt
 
 ** B Doremi/Client/CMakeLists.txt
 
