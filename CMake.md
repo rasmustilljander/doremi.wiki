@@ -1,24 +1,24 @@
-doremi/
-	A CMakeLists.txt
-	B Doremi/Client/CMakeLists.txt
-	C Doremi/CMakeLists.txt
-	D Doremi/Core/CMakeLists.txt
-	E Doremi/Server/CMakeLists.txt
-	F DoremiEngine/Audio/CMakeLists.txt
-	G DoremiEngine/CMakeLists.txt
-	H DoremiEngine/Core/CMakeLists.txt
-	I DoremiEngine/Graphic/CMakeLists.txt
-	J DoremiEngine/Memory/CMakeLists.txt
-	K DoremiEngine/Network/CMakeLists.txt
-	L DoremiEngine/Physics/CMakeLists.txt
-	M DoremiEngine/Script/CMakeLists.txt
-	N Utility/CMakeLists.txt	
-	O Utility/DynamicLoader/CMakeLists.txt
+* doremi/
+** A CMakeLists.txt
+** B Doremi/Client/CMakeLists.txt
+** C Doremi/CMakeLists.txt
+** D Doremi/Core/CMakeLists.txt
+** E Doremi/Server/CMakeLists.txt
+** F DoremiEngine/Audio/CMakeLists.txt
+** G DoremiEngine/CMakeLists.txt
+** H DoremiEngine/Core/CMakeLists.txt
+** I DoremiEngine/Graphic/CMakeLists.txt
+** J DoremiEngine/Memory/CMakeLists.txt
+** K DoremiEngine/Network/CMakeLists.txt
+** L DoremiEngine/Physics/CMakeLists.txt
+** M DoremiEngine/Script/CMakeLists.txt
+** N Utility/CMakeLists.txt	
+** O Utility/DynamicLoader/CMakeLists.txt
 
-doremi_resource/CMake/
-	P Modules/
-		Q create_source_group.cmake
-		R FindDirectX11.cmake
+* doremi_resource/CMake/
+** P Modules/
+** Q create_source_group.cmake
+** R FindDirectX11.cmake
 
 == A 
 The main file of all the cmake files in the project. It sets settings as debug/release and 32/64 bit. It also tells CMake where to look for other CMake files, and it builds meta data regardining external dependencies.
