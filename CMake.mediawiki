@@ -45,7 +45,7 @@
 == A 
 The main file of all the cmake files in the project. It sets settings as debug/release and 32/64 bit. It also tells CMake where to look for other CMake files, and it builds meta data regardining external dependencies.
 
-== B 
+== Ba
 Main file for Client project, the file specifies include directories and names for external dependencies. It also specifies build type, in this case, executable (exe).
 
 == C
