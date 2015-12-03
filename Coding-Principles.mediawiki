@@ -316,10 +316,10 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
  struct MyStruct
  {
-    MyStruct() : value(0) {} // Default constructor
-    MyStruct(const float& p_value1, const float& p_value2 ) : value1(p_value1), value1(p_value2) {}
+    MyStruct() // Default constructor if needed
+    MyStruct(const bool& p_value1, const float& p_value2 ) : value1(p_value1), value1(p_value2) {}
     ~MyStruct() {} // Non-virtual destructors
-    float value1;
+    bool value1 = false;
     float value2;
  }
 
