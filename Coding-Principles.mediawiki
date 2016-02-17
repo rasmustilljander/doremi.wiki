@@ -1,5 +1,3 @@
-Here will all the coding principles exist.
-
 = Folder structure =
 [[Folder structure]]
 
