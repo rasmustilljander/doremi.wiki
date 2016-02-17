@@ -89,7 +89,7 @@ http://stackoverflow.com/a/12080553
      YELLOW = 14,
      WHITE = 15
  };
- 
+* Test
  union ConsoleColor
  {
      ConsoleColor() { state = ConsoleColorEnum::BLACK; }
