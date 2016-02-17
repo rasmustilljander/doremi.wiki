@@ -1,0 +1,57 @@
+=== Comments ===
+* NEVER PUSH CODE WHICH STILL RESIDED IN COMMENTS.
+** Instead delete the code, it is saved in the commit history anyway.
+* Rules for documentation comments, see Documentation part.
+* Comments that use //
+** Should be short and concise.
+** Should start with a space after the slashes.
+** Should start with uppercase.
+** Should not end with a dot (.). (NOT SURE ABOUT THIS ONE)
+** Can be placed above a statement.
+** Can be placed after a statement.
+ void MyFunction() // This is a comment
+ {
+    // Code here
+ }
+
+ // This is also a comment
+ void MyOtherFunction()
+ {
+    // Code here
+ }
+
+* Comments that use  /* */
+** Should span multiple row, otherwise use //
+** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
+** Should end with a dot (.)
+ /* 
+ * This is a comment with can be followed more as a 
+ * sentence, which can explain the design and the usage
+ * of this method or statement.
+ */
+ void MyOtherFunction()
+ {
+    // Code here
+ }
+
+=== Documentation ===
+* Documentation is written in .hpp files.
+** Never write function documentation in .cpp files.
+** Comments for the content of functions should reside in .cpp files.
+* Every public function should be documented.
+** Private function can be documented, if so, do this in .hpp files.
+* Everything in public interfaces should be documented.
+* Documentation is done above the method or variable in question.
+* We can use Doxygen for generating documentation, Torbjörn will be happy (And a good experience as one must do this professionally)
+* If we use Doxygen, we should use a style picked from this https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html I suggest JavaDoc style.
+* Example of JavaDoc style for member variables in public interfaces
+ /**
+    This float has the value which is very important to cats.
+ */
+ float m_floatValue;
+
+* Example of JavaDoc style for public functions.
+ /**
+    This function is supposed to be called once for each thread each update. If it is not called correctly the universe will explode.
+ */
+ void MyMethod();
