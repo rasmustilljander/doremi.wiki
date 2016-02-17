@@ -13,16 +13,16 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 ** Group logical includes together, comments can be used for explanation.
  // Project specific
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
-
+ 
  // Timer
  #include <DoremiEngine/Timing/Include/Measurement/TimeMeasurementManager.hpp>
-
+ 
  // Third party
  #include <Bullet/SomeManager.hpp>
-
+ 
  // Standard libraries
  #include <string>
- 
+
 * Including within a project
 ** Use relative includes which starts from project root
  #include <Component/SpecificComponent.hpp>
@@ -34,7 +34,6 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 * Including within a project but expose file to other projects, should only be interfaces etc.
 ** Use relative paths which starts from repository root
  #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
-
 
 = Header guard =
 * Prefer #pragma once
