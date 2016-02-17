@@ -37,13 +37,13 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 
 = Header guard =
 * Prefer #pragma once
-** It is easer to switch if we have the same standard at the beginning.
+** It is easer to switch if we have the same standard at the start of the project.
 
 
 = Casts =
-* Avoid C-style casts, instead prefer '''static_cast''' or '''dynamic_cast'''.
+* Avoid C-style casts, '''reinterpret_cast''', and '''const_cast''' if possible.
+** Instead prefer '''static_cast''' or '''dynamic_cast'''.
 http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-cast
-* Avoid '''reinterpret_cast''' and '''const_cast''' if possible.
 
 
 
