@@ -87,14 +87,14 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 = Class =
 
-* Use initializer list in constructor for default values.
+* Use initializer list in constructor for all variables.
 * Always use virtual destructor
 * Always use override keyword when overriding
 * Declare order
-** Public declaration 
+** Public declaration
 ** Protected declaration
 ** Private declaration
-* Simple get/set functions  should be declared and defined in .header file
+* Simple get/set functions can be declared and defined in .header file
 * Simple get/set functions can be oneliners
 * Simple get functions should be declared '''const'''
  class MyClass : public AnotherClass
@@ -123,7 +123,8 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 = Struct =
 * Avoid pointers in structs
 * Skip inititalize, prefer constructor with arguments
-* Skip virtual destructor
+* Skip virtual destructor.
+* Forward declared member pointers must be properly deleted either in a .cpp file definition or by another class.
 
  struct MyStruct
  {
@@ -138,8 +139,8 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 [[Enum]]
 
 = Conditional statements =
-* Always use brackets even though there is only one execution
-* Always start curly brackets on the line below a statement
+* Always use brackets even though there is only one execution.
+* Always start curly brackets on the line below a statement.
  if(<condition>)
  {
      myFunction();
@@ -186,9 +187,10 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     }    
  }
 
-= For loop =
-* If possible, specify length of loop before engaging loop.
-* Use ++i instead of i++
+= Variables =
+* Always define variables as const if possible.
+* Avoid global variables as much as possible.
+* If possible, specify length of loop before engaging loop. Example
  void IterateMyVector(const std::vector<float>& myVector) 
  {
     const size_t length = myVector.size();
@@ -198,9 +200,9 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     }
  }
 
-= Variables =
-* Always define variables as const if possible.
-* Avoid global variables as much as possible.
+= Iterators =
+* Use c++11 range-for iterators for iterating.
+http://en.cppreference.com/w/cpp/language/range-for
 
 = Pointers =
 * Avoid pointers as much as it is practical.
