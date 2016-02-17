@@ -12,20 +12,11 @@ Here will all the coding principles exist.
 = Naming convention =
 [[Naming convention]]
 
-= Incode comments and documentation =
-[[Incode comments and documentation]]
+= In-code comments and documentation =
+[[In-code comments and documentation]]
 
 = License =
 [[License]]
-
-=== Variable naming convention ===
-* Always use English over any other language.
-* Avoid å, ä, ö in the source code, both code and comments should be free of theese.
-* Prefer long name instead of short name, we are all using IDEs anyway. 
- m_description > m_desc
-
-* Prefer easier to read code over file size.
- public void CalculateVectorX() > public void CalcVecX()
 
 === Comments ===
 * NEVER PUSH CODE WHICH STILL RESIDED IN COMMENTS.
