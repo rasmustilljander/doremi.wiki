@@ -185,7 +185,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 === License ===
 [[License]]
- 
+
 === Logging ===
 * We should use logging TODO
 * Logging lines can be done as oneliners
