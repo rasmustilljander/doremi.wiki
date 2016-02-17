@@ -1,4 +1,5 @@
-* Prefer enum class over enum
+= Enum class =
+* Prefer enum class over enum as much as possible.
  enum class Weekday 
  { 
     MONDAY, 
@@ -7,7 +8,11 @@
     ..., 
     SUNDAY 
  };
+* If practical try to define the size of the enum class
+ enum class Weekday : int8_t
+ /../
 
+* If one really requires plain old enums to exist put 
 * When enums is supposed to be use in combination with bitoperation we instead choose plain enums.
 ** However, when a enum is used, create a namespace with the name and append the enum with "real".
 ** The name of the file is then the same as the namespace, thus the usage of a regular enum becomes close to a enum class.
