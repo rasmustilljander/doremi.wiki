@@ -1,0 +1,26 @@
+* Prefer enum class over enum
+ enum class Weekday 
+ { 
+    MONDAY, 
+    TUESDAY, 
+    WEDNESDAY, 
+    ..., 
+    SUNDAY 
+ };
+
+* When enums is supposed to be use in combination with bitoperation we instead choose plain enums.
+** However, when a enum is used, create a namespace with the name and append the enum with "real".
+** The name of the file is then the same as the namespace, thus the usage of a regular enum becomes close to a enum class.
+ namespace WeekdayEnum
+ {
+    enum class WeekdayEnumReal
+    { 
+       MONDAY = 1, 
+       TUESDAY = 2, 
+       WEDNESDAY = 4, 
+       THURSDAY = 8, 
+       FRIDAY = 16, 
+       SATURDAY = 32, 
+       SUNDAY = 64 
+    };
+ }
