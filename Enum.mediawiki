@@ -76,13 +76,11 @@ http://stackoverflow.com/a/12080553
  {
      CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {}
      CircleBufferType(const int8_t& p_type) : typeValue(p_type) {}
- 0
      CircleBufferType& operator=(const CircleBufferTypeEnum& p_enum)
      {
          this->typeEnum = p_enum;
          return *this;
-     }
- 
+     } 
      bool operator==(const CircleBufferTypeEnum& p_enum)
      {
          if(typeEnum == p_enum)
