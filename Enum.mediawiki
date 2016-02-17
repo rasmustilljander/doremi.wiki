@@ -71,11 +71,10 @@ http://stackoverflow.com/a/12080553
      UNKNOWN,
  };
 
-* Then specify the union with 
+* Then specify the union with
  union CircleBufferType
  {
-     CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {} // Default constructor
- 
+     CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {}
      CircleBufferType(const int8_t& p_type) : typeValue(p_type) {}
  
      CircleBufferType& operator=(const CircleBufferTypeEnum& p_enum)
@@ -96,4 +95,3 @@ http://stackoverflow.com/a/12080553
      int8_t typeValue;
      CircleBufferTypeEnum typeEnum;
  };
- 
