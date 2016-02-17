@@ -31,24 +31,7 @@
 * If a file is located within the game itself it should be defined within the following namespace.
  namespace Doremi
  {
-     namespace Core
-     {
-         // Namespace used for core classes.
-     }
- }
-* If a file is located within the game itself it should be defined within the following namespace.
- namespace Doremi
- {
-     namespace Core
-     {
-         // Namespace used for core classes.
-     }
- }
-
-* If a file is located within the game itself it should be defined within the following namespace.
- namespace Doremi
- {
-     // Namespace used for core classes.
+     // Namespace used for client/server specific classes.
  }
 
 * If a file is located within the core part of the game it should be defined within the following namespace.
@@ -59,6 +42,41 @@
          // Namespace used for core classes.
      }
  }
+
+== Utilities ==
+* Everything under the Utilities library should reside in one of the following namespaces:
+ namespace Doremi
+ {
+     namespace Utilities
+     {
+         namespace Constants
+         {
+             // Namespace used for constants.
+         }
+         namespace IO
+         {
+             // Namespace used for pointer IO utility functionality.
+         }
+         namespace Logging
+         {
+             // Namespace used for pointer logging utility functionality.
+         }
+         namespace Memory
+         {
+             // Namespace used for pointer memory tility functionality.
+         }
+         namespace PointerArithmetic
+         {
+             // Namespace used for pointer arithmetic utility functionality.
+         }
+         namespace String
+         {
+             // Namespace used for string utility functionality.
+         }
+     }
+ }
+Constants/
+
 
 = Resource repository =
  <repositoryRoot>
