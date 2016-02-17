@@ -121,10 +121,12 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
 = Struct =
-* Avoid pointers in structs
+* Avoid pointers in structs if possible
+** If pointers is used anyway, make sure to define if the struct is resposible for the data or not (delete).
+* Forward declared member pointers must be properly deleted either in a .cpp file definition or by another class.
 * Skip inititalize, prefer constructor with arguments
 * Skip virtual destructor.
-* Forward declared member pointers must be properly deleted either in a .cpp file definition or by another class.
+
 
  struct MyStruct
  {
