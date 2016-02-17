@@ -76,7 +76,7 @@ http://stackoverflow.com/a/12080553
  {
      CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {}
      CircleBufferType(const int8_t& p_type) : typeValue(p_type) {}
-
+ 
      CircleBufferType& operator=(const CircleBufferTypeEnum& p_enum)
      {
          this->typeEnum = p_enum;
@@ -91,7 +91,7 @@ http://stackoverflow.com/a/12080553
          }
          return false;
      }
-  
+ 
      int8_t typeValue;
      CircleBufferTypeEnum typeEnum;
  };
