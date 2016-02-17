@@ -75,36 +75,3 @@ Here will all the coding principles exist.
     This function is supposed to be called once for each thread each update. If it is not called correctly the universe will explode.
  */
  void MyMethod();
-
-== Functions ==
-
-* Begin functions with a uppercase letters
-* Always fetch return data before return statement
-** Wrappers and interfaces that call yet another method may return as oneliners.
- float GetData()
- {
-    const float returnData = GetSomeData();
-    return returnData;
- }
-
-* Get coefficients/factors in the beginning of function
-* If multiplication with use of factors is done on return statement, use parenthesis.
- float GetChanceOfCrime()
- {
-    const float criminalFactor = GetCriminalFactor();
-    const float todaysChance = God::GetInstance().GetTodaysChanceForCrime();
-    return (todaysChance * criminalFactor);
- }
-
-* Parameterlist variable should be prefixed with "p_", always use '''const''' and '''&''' as shown below. 
-* If possible the usage of pointers.
- public void <functionName>(const float& p_variableName)
-
-* Out variables should be prefixed with "o_"
- public void <functionName>(float& o_variableName)
-
-* Always start curly brackets on the line below a statement
- public <functionName>() 
- { 
-     // Code here
- }
