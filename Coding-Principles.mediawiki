@@ -3,8 +3,8 @@ Here will all the coding principles exist.
 = Folder structure =
 [[Folder structure]]
 
-= Technical Aspects =
-[[Technical Aspects]]
+= Technical conventions =
+[[Technical conventions]]
 
 = Formatting conventions =
 [[Formatting conventions]]
