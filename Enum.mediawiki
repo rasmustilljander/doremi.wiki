@@ -33,6 +33,8 @@
 * Do not use c-style casts.
 ** Intead specify the desired operations by yourself.
 http://stackoverflow.com/a/12080553
+
+== Layout ==
 * Layout variation 1
  enum class Weekday : int8_t
  { 
