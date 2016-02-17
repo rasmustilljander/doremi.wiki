@@ -41,7 +41,7 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 
 
 = Casts =
-* Avoid C-style casts, '''reinterpret_cast''', and '''const_cast''' if possible.
+* Avoid C-style casts, reinterpret_cast, and const_cast if possible.
 ** Instead prefer '''static_cast''' or '''dynamic_cast'''.
 http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-cast
 
