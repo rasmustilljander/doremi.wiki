@@ -1,4 +1,4 @@
-=== Variable naming convention ===
+= Variable naming convention =
 * Always use English over any other language.
 * Avoid å, ä, ö in the source code, both code and comments should be free of theese.
 * Prefer long name instead of short name, we are all using IDEs anyway. 
@@ -16,7 +16,7 @@
 * Global variables prefix g_
  g_myVariableName
 
-== Functions ==
+= Functions =
 
 * Begin functions with a uppercase letters
 * Always fetch return data before return statement
