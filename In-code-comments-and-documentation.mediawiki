@@ -24,14 +24,13 @@
 ** Should span multiple rows, otherwise use //
 ** Can contain design decisions and longer, more explaining, text about a statement, method, class etc.
 ** Should end with a dot (.)
- /* 
- This is a comment with can be followed more as a 
- sentence, which can explain the design and the usage
- of this method or statement.
- */
  void MyOtherFunction()
  {
-    // Code here
+     /* 
+     This is a comment with can be followed more as a 
+     sentence, which can explain the design and the usage
+     of this method or statement.
+ */
  }
 
 === Documentation ===
