@@ -1,4 +1,4 @@
-=== Include and forward declarations ===
+= Include and forward declarations =
 * Includes should always use forward slash, never backwards slash.
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
 * Include using lesser than or greather brackets instead of ""
@@ -29,17 +29,17 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
  #include <Do-Re-Mi-Engine/Core/Include/SharedContext.hpp>
 
 
-=== Header guard ===
+= Header guard =
 * Prefer #pragma once
 ** It is easer to switch if we have the same standard at the beginning.
 
 
-=== Casts ===
+= Casts =
 * Avoid C-style casts, instead prefer '''static_cast''' or '''dynamic_cast'''
 http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-cast
 
 
-=== Preprocessing ===
+= Preprocessing =
 * Avoid macros and custom defines as much as possible, both from our project and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
 * Things such as typedef to increase readability might be OK. This might need some discussing. (NOT SURE ABOUT THIS ONE)
@@ -47,7 +47,7 @@ http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-
 * Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
 http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 
-=== Integer types ===
+= Integer types =
 * Prefer size_t over unsigned int
 * Use the following rules when choosing integer
  size_t over unsigned int
@@ -57,17 +57,17 @@ http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 http://www.cplusplus.com/reference/cstdint/
 
 
-=== Strings ===
+= Strings =
 * As much as practical, prefer std::string over char*
 * Optimizations can be made if string operations is identified as bottlenecks.
 
 
-=== Lambda expressions ===
+= Lambda expressions =
 * Skip lambda in this project
 http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
-== Class ==
+= Class =
 * Class member variables
  float m_velocityVectorX;
 
@@ -104,7 +104,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  };
 
 
-== Struct ==
+= Struct =
 * Avoid pointers in structs
 * Skip inititalize, prefer constructor with arguments
 * Skip virtual destructor
@@ -118,7 +118,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     float value2;
  }
 
-== Enum ==
+= Enum =
 * Prefer enum class over enum
  enum class Weekday 
  { 
@@ -146,7 +146,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     };
  }
 
-== Conditional statements ==
+= Conditional statements =
 * Always use brackets even though there is only one execution
 * Always start curly brackets on the line below a statement
  if(<condition>)
@@ -167,7 +167,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  else{ /* This else should never happend, I have not forgotten it. */ }
 
 
-== Try / catch ==
+= Try / catch =
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
 * The second method structure can replace the first one and the code will actually be faster as it does not create any branches within the method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.
 
@@ -193,7 +193,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
     }    
  }
 
-== For loop ==
+= For loop =
 * If possible, specify length of loop before engaging loop.
 * Use ++i instead of i++
  void IterateMyVector(const std::vector<float>& myVector) 
@@ -204,3 +204,11 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
         // Code here
     }
  }
+
+= Variables =
+* Always define variables as const if possible.
+* Avoid pointers as much as it is practical.
+** When pointers are neccessary, instead try to use '''shared_ptr'''
+http://en.cppreference.com/w/cpp/memory/shared_ptr
+
+* Avoid global variables as much as possible.
