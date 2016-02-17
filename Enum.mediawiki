@@ -63,6 +63,7 @@ http://stackoverflow.com/a/12080553
  };
 
 == Using Unions ==
+* a
  enum class ConsoleColorEnum : size_t
  {
      BLACK = 0,
@@ -87,8 +88,7 @@ http://stackoverflow.com/a/12080553
      MANGENTA = 13,
      YELLOW = 14,
      WHITE = 15
- };
- 
+ }; 
  union ConsoleColor
  {
      ConsoleColor() { state = ConsoleColorEnum::BLACK; }
