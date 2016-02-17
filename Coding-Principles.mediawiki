@@ -1,24 +1,23 @@
 Here will all the coding principles exist.
 
-== Folder structure ==
+= Folder structure =
 [[Folder structure]]
 
-== Technical Aspects ==
+= Technical Aspects =
 [[Technical Aspects]]
 
-== Formatting conventions ==
+= Formatting conventions =
 [[Formatting conventions]]
 
-== Naming convention ==
+= Naming convention =
 [[Naming convention]]
 
-== Incode comments and documentation ==
+= Incode comments and documentation =
 [[Incode comments and documentation]]
 
-== License ==
+= License =
 [[License]]
 
-== General stuff ==
 === Variable naming convention ===
 * Always use English over any other language.
 * Avoid å, ä, ö in the source code, both code and comments should be free of theese.
