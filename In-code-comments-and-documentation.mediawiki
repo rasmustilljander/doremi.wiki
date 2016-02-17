@@ -1,6 +1,7 @@
 === Comments ===
-* NEVER PUSH CODE WHICH STILL RESIDED IN COMMENTS.
+* Never push legacy code which still exists as comments.
 ** Instead delete the code, it is saved in the commit history anyway.
+** In extreme cases, at least put the outcommented code as the only change in one commit. In that case it can easily be reverted.
 * Comments that start with //
 ** Should start with a space after the slashes.
 ** Should be short and concise.
