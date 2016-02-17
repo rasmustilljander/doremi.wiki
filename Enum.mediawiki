@@ -13,44 +13,42 @@
  /../
 
 = Regular enum =
-* In the cases one must use regular enums at
-** However, when a enum is used, create a namespace with the name and append the enum with "real".
+* In extreme cases one can use regular enums.
+* Put regular enums within a namespace namespace with the name and append the enum with "real".
 ** The name of the file is then the same as the namespace, thus the usage of a regular enum becomes close to a enum class.
+ // File WeekdayEnum.hpp
  namespace WeekdayEnum
  {
     enum WeekdayEnumReal
     { 
-       MONDAY = 1, 
-       TUESDAY = 2, 
-       WEDNESDAY = 4, 
-       THURSDAY = 8, 
-       FRIDAY = 16, 
-       SATURDAY = 32, 
-       SUNDAY = 64 
+        MONDAY, 
+        TUESDAY, 
+        WEDNESDAY, 
+        ..., 
+        SUNDAY 
     };
  }
+
+= Bit operations =
+*
+ enum WeekdayEnumReal : int8_t
+ { 
+    MONDAY = 1, 
+    TUESDAY = 2, 
+    WEDNESDAY = 4, 
+    THURSDAY = 8, 
+    FRIDAY = 16, 
+    SATURDAY = 32, 
+    SUNDAY = 64 
+ };
 * This variation is also ok
- namespace WeekdayEnum
- {
-    enum WeekdayEnumReal
-    { 
-       MONDAY = 0x01, 
-       TUESDAY = 0x02, 
-       WEDNESDAY = 0x04, 
-       THURSDAY = 0x08, 
-       FRIDAY = 0x10, 
-       SATURDAY = 0x20, 
-       SUNDAY = 0x40
-    };
- }
-
-= Bit operations and enums =
-* When enums is supposed to be use in combination with bitoperation one can instead chose to use enums.
-
-
-
-* Example of useage using plain enums.
- void SomeMethod(int8_t flags)
- {
-  SomeMethod(WeekdayEnum::MONDAY & WeekdayEnum::TUESDAY);
- }
+ enum class WeekdayEnum : int8_t
+ { 
+    MONDAY = 0x01, 
+    TUESDAY = 0x02, 
+    WEDNESDAY = 0x04, 
+    THURSDAY = 0x08, 
+    FRIDAY = 0x10, 
+    SATURDAY = 0x20, 
+    SUNDAY = 0x40
+ };
