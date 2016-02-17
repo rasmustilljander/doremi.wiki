@@ -7,11 +7,13 @@ Here will all the coding principles exist.
 [[Technical Aspects]]
 
 == Formatting conventions ==
+[[Formatting conventions]]
 
 == Naming convention ==
+[[Naming convention]]
 
-== Documentation & Comments ==
-
+== Incode comments and documentation ==
+[[Incode comments and documentation]]
 
 == License ==
 [[License]]
