@@ -1,10 +1,12 @@
-= Tabs =
-* 4 space insteads of tabs
-* Remember to put this in Visual studio
-
 = Newlines =
 * One newline between function definitions.
 * Avoid unnecessary newlines, keep the code clean and tidy.
+
+
+=Everything else in this section is enforced by the formatting script.=
+
+= Tabs =
+* 4 space insteads of tabs
 
 = Whitespace =
 * Avoid unnecessary whitespace
@@ -18,9 +20,3 @@
 * For paramterlists put the comma after each statement followed by a space.
  float a = b = c = 5.0f;
  MyFunctionCall(a, b, c);
-
-= Rowlengths =
-* Max rowlength has been determined to be 100.
-* If the rows becomes longer, newlines can be used to split the line. Putting a statement on multiple lines is undefined as it depends on the situation. Ergo, do whatever you feel fits most.
- void MyLongFunction(const float& p_floatOne, const float& p_floatTwo, 
-                     const float& p_floatThree, const float& p_floatFour);
