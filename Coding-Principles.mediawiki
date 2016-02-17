@@ -3,6 +3,19 @@ Here will all the coding principles exist.
 == Folder structure ==
 [[Folder structure]]
 
+== Technical Aspects ==
+[[Technical Aspects]]
+
+== Formatting conventions ==
+
+== Naming convention ==
+
+== Documentation & Comments ==
+
+
+== License ==
+[[License]]
+
 == General stuff ==
 === Variable naming convention ===
 * Always use English over any other language.
@@ -115,9 +128,6 @@ http://en.cppreference.com/w/cpp/memory/shared_ptr
  */
  void MyMethod();
 
-=== License ===
-[[License]]
-
 === Logging ===
 * We should use logging TODO
 * Logging lines can be done as oneliners
@@ -154,6 +164,3 @@ http://en.cppreference.com/w/cpp/memory/shared_ptr
  { 
      // Code here
  }
-
-== Technical Aspects ==
-[[Technical Aspects]]
