@@ -14,22 +14,22 @@
 * Specification for using specific namespaces should be done within each scope (function).
 * In extreme cases namespaces can be specified per .cpp file.
 * If a file is located within the Engine it should define its code to exist within the following namespace
- namespace <EngineName> 
+ namespace DoremiEngine
  {
     // Code here
  }
 
-* Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace.
- namespace <EngineName> 
+* Furthermore, if it is a subsystem of the engine it should define its code to exist withing the following namespace. Example is Audio below
+ namespace DoremiEngine 
  {
-    namespace <EngineSubsystemName> 
+    namespace Audio 
     {
        // Code here
     }
  }
 
 * Lastly, the game should have its own namespace
- namespace <GameName>
+ namespace Doremi
  {
     // Code here
  }
