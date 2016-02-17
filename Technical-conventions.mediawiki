@@ -10,7 +10,7 @@
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
 http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename
 
-** Group logical includes together, comments can be used for explanation.
+* Group logical includes together, comments can be used for explanation.
  // Project specific
  #include <GameEngine/Physics/Include/PhysicsManager.hpp>
  
@@ -41,8 +41,10 @@ http://stackoverflow.com/questions/21593/what-is-the-difference-between-include-
 
 
 = Casts =
-* Avoid C-style casts, instead prefer '''static_cast''' or '''dynamic_cast'''
+* Avoid C-style casts, instead prefer '''static_cast''' or '''dynamic_cast'''.
 http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-cast
+* Avoid '''reinterpret_cast''' and '''const_cast''' if possible.
+
 
 
 = Preprocessing =
