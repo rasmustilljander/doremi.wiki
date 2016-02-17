@@ -88,7 +88,8 @@ http://stackoverflow.com/a/12080553
      MANGENTA = 13,
      YELLOW = 14,
      WHITE = 15
- }; 
+ };
+ 
  union ConsoleColor
  {
      ConsoleColor() { state = ConsoleColorEnum::BLACK; }
@@ -99,3 +100,4 @@ http://stackoverflow.com/a/12080553
      ConsoleColorEnum state;
      size_t stateValue;
  };
+ 
