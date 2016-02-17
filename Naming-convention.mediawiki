@@ -1,4 +1,12 @@
-= Variables =
+=== Variable naming convention ===
+* Always use English over any other language.
+* Avoid å, ä, ö in the source code, both code and comments should be free of theese.
+* Prefer long name instead of short name, we are all using IDEs anyway. 
+ m_description > m_desc
+
+* Prefer easier to read code over file size.
+ public void CalculateVectorX() > public void CalcVecX()
+
 * Member variable prefix m_
  m_myVariableName
 * Parameter variable p_
