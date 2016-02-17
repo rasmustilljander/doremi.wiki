@@ -1,3 +1,8 @@
+= Namespace =
+* Never specify '''using namespace xxx;''' within a header file.
+* Specification for using specific namespaces should be done within each scope (function).
+* In extreme cases namespaces can be specified per .cpp file.
+
 = Include and forward declarations =
 * Includes should always use forward slash, never backwards slash.
 * Avoid #include statements in header files, instead use forward declarations and instead include in corresponding.cpp file.
