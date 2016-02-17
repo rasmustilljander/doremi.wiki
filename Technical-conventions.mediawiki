@@ -159,12 +159,14 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
 = Try / catch =
+* Do not throw exceptions between shared library borders as it's not guaranteed that they will be catched.
+** Our modules should never throw exceptions that goes uncaught outside the scope of the module.
 * Try/catch methodologies can be overused, however, they are very often underused. Attempt to use try/catch when it fits. Example below (Not the perfect example)
 * The second method structure can replace the first one and the code will actually be faster as it does not create any branches within the method. It, however, requires the developer to design it correctly from the beginning by putting "throw" statement inside the method thats being called.
 
  void <methodName>() 
  {
-    MyObject* myObject = FetchMyObjectPointerFromDB();
+    MyObject* myObject = FetchMyObjectPointerFromSomewhere();
     if(myObject != nullptr) 
     {
        PerformActionOnMyObject(myObject);
@@ -175,7 +177,7 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
  {
     try  
     {
-       MyObject* myObject = FetchMyObjectPointerFromDB();
+       MyObject* myObject = FetchMyObjectPointerFromSomewhere();
        PerformActionOnMyObject(myObject);
     }
     catch(<someException> e)
@@ -198,8 +200,10 @@ http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 = Variables =
 * Always define variables as const if possible.
-* Avoid pointers as much as it is practical.
-** When pointers are neccessary, instead try to use '''shared_ptr'''
-http://en.cppreference.com/w/cpp/memory/shared_ptr
-
 * Avoid global variables as much as possible.
+
+= Pointers =
+* Avoid pointers as much as it is practical.
+* When pointers are neccessary, instead '''try''' to use '''shared_ptr''' or '''unique_ptr''' instead.
+http://en.cppreference.com/w/cpp/memory/shared_ptr
+http://en.cppreference.com/w/cpp/memory/unique_ptr
