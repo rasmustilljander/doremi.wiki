@@ -66,9 +66,9 @@ http://stackoverflow.com/a/12080553
 * First define the enum as usual.
  enum class CircleBufferTypeEnum : int8_t
  {
-     TEXT,
-     COMMAND,
-     UNKNOWN,
+     TEXT = 1,
+     COMMAND = 2,
+     UNKNOWN = 4,
  };
 
 * Then create the union.
@@ -100,3 +100,20 @@ http://stackoverflow.com/a/12080553
      int8_t typeValue;
      CircleBufferTypeEnum typeEnum;
  };
+* It is also possible to specify any other kind of operation for the union.
+
+=== Union useage ===
+ #include <iostream>
+ 
+ void SomeFunction(CircleBufferType p_type)
+ {
+     using namespace std;
+     cout << p_type.typeValue << endl;
+     SomeFunction(CircleBufferType(CircleBufferTypeEnum::COMMAND));
+     SomeFunction(CircleBufferType(1));
+ 
+     if(CircleBufferType(1) == CircleBufferType(CircleBufferTypeEnum::TEXT ))
+     {
+         // True
+     }
+ }
