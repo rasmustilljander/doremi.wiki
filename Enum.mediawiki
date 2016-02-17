@@ -16,10 +16,10 @@
 * In extreme cases one can use regular enums.
 * Put regular enums within a namespace namespace with the name and append the enum with "real".
 ** The name of the file is then the same as the namespace, thus the usage of a regular enum becomes close to a enum class.
- // File WeekdayEnum.hpp
- namespace WeekdayEnum
+ // File Weekday.hpp
+ namespace Weekday
  {
-    enum WeekdayEnumReal
+    enum WeekdayReal
     { 
         MONDAY, 
         TUESDAY, 
@@ -30,8 +30,10 @@
  }
 
 = Bit operations =
-*
- enum WeekdayEnumReal : int8_t
+* Manually specify the operations.
+ http://stackoverflow.com/a/12080553
+* Layout variation 1
+ enum class Weekday : int8_t
  { 
     MONDAY = 1, 
     TUESDAY = 2, 
@@ -41,8 +43,8 @@
     SATURDAY = 32, 
     SUNDAY = 64 
  };
-* This variation is also ok
- enum class WeekdayEnum : int8_t
+* Layout variation 2
+ enum class Weekday : int8_t
  { 
     MONDAY = 0x01, 
     TUESDAY = 0x02, 
