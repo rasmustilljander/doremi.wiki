@@ -63,16 +63,18 @@ http://stackoverflow.com/a/12080553
  };
 
 == Using Unions ==
+* First define the enum as usual.
  enum class CircleBufferTypeEnum : int8_t
  {
      TEXT,
      COMMAND,
      UNKNOWN,
  };
- 
+
+* Then specify the union with 
  union CircleBufferType
  {
-     CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {}
+     CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {} // Default constructor
  
      CircleBufferType(const int8_t& p_type) : typeValue(p_type) {}
  
