@@ -101,10 +101,6 @@ http://en.cppreference.com/w/cpp/memory/shared_ptr
  */
  void MyMethod();
 
-=== Logging ===
-* We should use logging TODO
-* Logging lines can be done as oneliners
-
 == Functions ==
 
 * Begin functions with a uppercase letters
