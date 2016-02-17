@@ -71,19 +71,22 @@ http://stackoverflow.com/a/12080553
      UNKNOWN,
  };
 
-* Then specify the union with.
+* Then create the union.
  union CircleBufferType
  {
+* Constructor which takes a enum.
      CircleBufferType(const CircleBufferTypeEnum& p_enum) : typeEnum(p_enum) {}
-
+* Constructor which takes a numerical value.
      CircleBufferType(const int8_t& p_type) : typeValue(p_type) {}
 
+* Assignment operator
      CircleBufferType& operator=(const CircleBufferTypeEnum& p_enum)
      {
          this->typeEnum = p_enum;
          return *this;
      }
- 
+
+* Equal operator
      bool operator==(const CircleBufferTypeEnum& p_enum)
      {
          if(typeEnum == p_enum)
@@ -92,7 +95,8 @@ http://stackoverflow.com/a/12080553
          }
          return false;
      }
- 
+
+*The two variables one can use to check the value of the union.
      int8_t typeValue;
      CircleBufferTypeEnum typeEnum;
  };
