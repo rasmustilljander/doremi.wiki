@@ -49,20 +49,29 @@ http://stackoverflow.com/questions/28002/regular-cast-vs-static-cast-vs-dynamic-
 = Preprocessing =
 * Avoid macros and custom defines as much as possible, both from our project and external libraries. It adds a complexity which can be really hard to resolve when expanding and/or changing libraries.
 
-* Things such as typedef to increase readability might be OK. This might need some discussing. (NOT SURE ABOUT THIS ONE)
+* Typedefs to increase readability may be used it deemed helpful.
 
 * Avoid SAFE_DELETE macros, if some kind of safe delete is required, use templates.
 http://stackoverflow.com/questions/540920/which-version-of-safe-delete-is-better
 
 = Integer types =
-* Prefer size_t over unsigned int
-* Use the following rules when choosing integer
- size_t over unsigned int
- otherwise signed int
-* If some special integer type is required, use the ones specified in the following include
- #include <cstdint>
-http://www.cplusplus.com/reference/cstdint/
-
+* Avoid int if possible.
+* Use integer types which matches the use-case.
+** Using correct integer types asserts the use-case for the reader.
+* Use integer types specified in the following include
+ #include <cstdint> // http://www.cplusplus.com/reference/cstdint/
+** 8 bytes
+ int8_t (signed)
+ uint8_t (unsigned)
+** 16 bytes
+ int16_t (signed)
+ uint16_t (unsigned)
+** 32 bytes
+int32_t (signed)
+uint32_t (unsigned)
+** 64 bytes
+ int64_t (signed)
+ uint64_t (unsigned)
 
 = Strings =
 * As much as practical, prefer std::string over char*
@@ -70,13 +79,12 @@ http://www.cplusplus.com/reference/cstdint/
 
 
 = Lambda expressions =
-* Skip lambda in this project
+* Keep the amount of lambda expression in the low for this project
+** However, you are encouraged to use lambda if one can understand and teach the rest of the group.
 http://stackoverflow.com/questions/7627098/what-is-a-lambda-expression-in-c11
 
 
 = Class =
-* Class member variables
- float m_velocityVectorX;
 
 * Use initializer list in constructor for default values.
 * Always use virtual destructor
