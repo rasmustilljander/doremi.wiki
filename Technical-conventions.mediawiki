@@ -211,3 +211,8 @@ http://en.cppreference.com/w/cpp/language/range-for
 * When pointers are neccessary, instead '''try''' to use '''shared_ptr''' or '''unique_ptr''' instead.
 http://en.cppreference.com/w/cpp/memory/shared_ptr
 http://en.cppreference.com/w/cpp/memory/unique_ptr
+
+= Increment Operator =
+* Prefer ++i over i++
+http://stackoverflow.com/questions/1812990/incrementing-in-c-when-to-use-x-or-x
+http://www.idinews.com/peeves/prefixIncr.html
